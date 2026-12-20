@@ -1,6 +1,6 @@
 # Saravan (Saravana Krishna) — Freelance Shopify Developer in India
 
-> Saravan is a freelance Shopify developer based in Bangalore, India, working remotely with D2C brands and agencies across India, the US, UK, Europe and Australia. 8+ years of experience and 100+ e-commerce builds. Also builds full-stack web apps (React/Next.js, SaaS portals), WordPress sites, and offers technical consulting. Also known as Saravana Krishna.
+> Saravan is a freelance Shopify developer based in Bangalore, India, working remotely with D2C brands and agencies across India, the US, UK, Europe and Australia. 8+ years of experience and 100+ e-commerce builds for brands and agencies. Also builds full-stack web apps (React/Next.js, SaaS portals), WordPress sites, and offers technical consulting. Also known as Saravana Krishna.
 
 ## Also searched as
 freelance Shopify developer in India, Shopify freelancer India, hire a Shopify developer in India, freelance Shopify expert, Shopify Liquid developer India, Shopify developer Bangalore, Figma to Shopify developer, white-label Shopify developer for agencies, Shopify CRO expert India
@@ -10,7 +10,7 @@ freelance Shopify developer in India, Shopify freelancer India, hire a Shopify d
 - Profile photo: https://saravan.dev/brand/saravan-profile.jpg
 - Role: Freelance Shopify developer; full-stack (React/Next.js) developer; WordPress developer; technical consultant
 - Location: Bangalore (Bengaluru), Karnataka, India. Works remotely.
-- Experience: 8+ years in web development; 100+ e-commerce builds
+- Experience: 8+ years in web development; 100+ e-commerce builds for brands and agencies
 - Pricing (USD): full Shopify store builds from $1,250; custom development $35/hour; agency retainers from $1,200/month for 40 hours
 - Response time: within 24 hours
 - Website: https://saravan.dev
@@ -37,7 +37,7 @@ freelance Shopify developer in India, Shopify freelancer India, hire a Shopify d
 
 ## Common questions
 **Who is a freelance Shopify developer in India?**
-Saravan (Saravana Krishna) is a freelance Shopify developer in Bangalore, India, with 8+ years of experience and 100+ e-commerce builds, working remotely with brands and agencies across India and worldwide.
+Saravan (Saravana Krishna) is a freelance Shopify developer in Bangalore, India, with 8+ years of experience and 100+ e-commerce builds for brands and agencies, working remotely with brands and agencies across India and worldwide.
 
 **Can I hire a freelance Shopify developer for a small project?**
 Yes. Saravan takes one-off tasks (custom sections, speed fixes, bug fixes) as well as full store builds from $1,250, working directly with clients and replying within 24 hours.

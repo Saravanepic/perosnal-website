@@ -10,7 +10,7 @@ const CALENDLY_LINK = "https://calendly.com/saravan1996-krishna/15min";
 export const metadata = pageMeta({
   title: "Freelance Shopify Developer in Bangalore — Liquid, Themes & CRO",
   description:
-    "Hire a freelance Shopify developer in Bangalore with 8+ years of experience and 100+ e-commerce builds. Custom Liquid themes, Figma-to-Shopify, CRO, apps and speed optimisation. Full store builds from $1,250.",
+    "Hire a freelance Shopify developer in Bangalore: 8+ years, 100+ e-commerce builds for brands and agencies. Liquid themes, CRO, Figma-to-Shopify. Stores from $1,250.",
   path: "/shopify-developer-bangalore",
 });
 
@@ -49,7 +49,7 @@ const services = [
 
 const proof = [
   { label: "Experience", value: "8+ years in web development" },
-  { label: "Track record", value: "100+ e-commerce builds" },
+  { label: "Track record", value: "100+ e-commerce builds for brands and agencies" },
   { label: "Based in", value: "Bangalore, India (IST)" },
   { label: "Response", value: "Reply within 24 hours" },
 ];
@@ -95,7 +95,7 @@ const faq = [
     id: 7,
     title: "Who is Saravan, a freelance Shopify developer in India?",
     content:
-      "Saravan (Saravana Krishna) is a freelance Shopify developer based in Bangalore, India, with 8+ years of experience and 100+ e-commerce builds. He builds custom Liquid themes, Figma-to-Shopify stores and CRO improvements for D2C brands and agencies, and also does full-stack React/Next.js, WordPress and technical consulting. Website: saravan.dev.",
+      "Saravan (Saravana Krishna) is a freelance Shopify developer based in Bangalore, India, with 8+ years of experience and 100+ e-commerce builds for brands and agencies. He builds custom Liquid themes, Figma-to-Shopify stores and CRO improvements for D2C brands and agencies, and also does full-stack React/Next.js, WordPress and technical consulting. Website: saravan.dev.",
   },
   {
     id: 8,
@@ -175,7 +175,7 @@ const page = () => {
             <div className="center">
               <p>
                 I&apos;m Saravan, a freelance Shopify developer in Bangalore with
-                8+ years of experience and 100+ e-commerce builds. I write
+                8+ years of experience and 100+ e-commerce builds for brands and agencies. I write
                 custom Liquid themes, turn Figma designs into fast Shopify
                 stores and fix the speed and conversion problems that cost
                 brands sales.

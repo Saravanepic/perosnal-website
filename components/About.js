@@ -30,7 +30,7 @@ const About = ({
                 <li>
                   <div className="list_inner">
                     <span>Location</span>
-                    <h3>Based in Bangalore | From Vizag</h3>
+                    <h3>Based in <a href="/shopify-developer-bangalore" style={{ color: "inherit", textDecoration: "none" }}>Bangalore</a> | From Vizag</h3>
                   </div>
                 </li>
                 <li>

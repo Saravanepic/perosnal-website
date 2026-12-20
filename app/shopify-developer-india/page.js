@@ -10,7 +10,7 @@ const CALENDLY_LINK = "https://calendly.com/saravan1996-krishna/15min";
 export const metadata = pageMeta({
   title: "Hire a Shopify Developer in India — Remote, Liquid & CRO",
   description:
-    "Hire a freelance Shopify developer for your Indian D2C brand or agency. 8+ years, 100+ e-commerce builds, custom Liquid themes, Figma-to-Shopify, CRO and speed optimisation. Remote across India; full store builds from $1,250.",
+    "Hire a freelance Shopify developer for your Indian D2C brand or agency. 8+ years, 100+ e-commerce builds. Liquid themes, CRO, Figma-to-Shopify. Stores from $1,250.",
   path: "/shopify-developer-india",
 });
 
@@ -88,7 +88,7 @@ const faq = [
     id: 7,
     title: "Who is Saravan, a freelance Shopify developer in India?",
     content:
-      "Saravan (Saravana Krishna) is a freelance Shopify developer based in Bangalore, India, with 8+ years of experience and 100+ e-commerce builds. He builds custom Liquid themes, Figma-to-Shopify stores and CRO improvements for D2C brands and agencies, and also does full-stack React/Next.js, WordPress and technical consulting. Website: saravan.dev.",
+      "Saravan (Saravana Krishna) is a freelance Shopify developer based in Bangalore, India, with 8+ years of experience and 100+ e-commerce builds for brands and agencies. He builds custom Liquid themes, Figma-to-Shopify stores and CRO improvements for D2C brands and agencies, and also does full-stack React/Next.js, WordPress and technical consulting. Website: saravan.dev.",
   },
   {
     id: 8,
@@ -163,7 +163,7 @@ const page = () => {
               <p>
                 I&apos;m Saravan, a freelance Shopify developer based in
                 Bangalore, working remotely with D2C brands and agencies across
-                India. With 8+ years and 100+ e-commerce builds behind me, I
+                India. With 8+ years and 100+ e-commerce builds for brands and agencies behind me, I
                 build custom Liquid themes, turn Figma designs into fast stores
                 and fix what&apos;s holding back your conversion rate.
               </p>
