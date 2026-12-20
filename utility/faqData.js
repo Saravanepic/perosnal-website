@@ -54,4 +54,10 @@ export const faqData = [
     content:
       "I offer ongoing support and maintenance services to ensure your website remains up-to-date and functions smoothly. This includes updates, bug fixes, and enhancements as needed. You can choose from various support plans based on your requirements.",
   },
+  {
+    id: 10,
+    title: "Can I hire a freelance Shopify developer for a small or one-off project?",
+    content:
+      "Yes. As a freelance Shopify developer I take on both one-off tasks, like a custom section, a speed fix or a bug, and full store builds from $1,250. You work directly with me, with no agency overhead. Send the scope and I'll reply with a fixed quote and timeline within 24 hours.",
+  },
 ];

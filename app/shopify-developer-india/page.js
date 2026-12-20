@@ -84,6 +84,18 @@ const faq = [
     content:
       "Message me on WhatsApp or book a 15-minute call. Share your store link or designs, scope and timeline, and I'll reply within 24 hours.",
   },
+  {
+    id: 7,
+    title: "Who is Saravan, a freelance Shopify developer in India?",
+    content:
+      "Saravan (Saravana Krishna) is a freelance Shopify developer based in Bangalore, India, with 8+ years of experience and 100+ e-commerce builds. He builds custom Liquid themes, Figma-to-Shopify stores and CRO improvements for D2C brands and agencies, and also does full-stack React/Next.js, WordPress and technical consulting. Website: saravan.dev.",
+  },
+  {
+    id: 8,
+    title: "Can I hire a freelance Shopify developer for a small or one-off project?",
+    content:
+      "Yes. As a freelance Shopify developer I take on both one-off tasks, like a custom section, a speed fix or a bug, and full store builds from $1,250. You work directly with me, with no agency overhead. Send the scope and I'll reply with a fixed quote and timeline within 24 hours.",
+  },
 ];
 
 const jsonLd = {
