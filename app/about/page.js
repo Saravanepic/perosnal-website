@@ -9,7 +9,7 @@ import { pageMeta } from "@/utility/seo";
 export const metadata = pageMeta({
   title: "About — Freelance Shopify Developer in Bangalore",
   description:
-    "Saravan is a Bangalore-based Shopify Expert and React/Next.js developer with 8+ years of experience and 100+ e-commerce builds, working as a white-label development partner for agencies and directly with D2C brands.",
+    "Saravan (Saravana Krishna) is a freelance Shopify developer in India, based in Bangalore, with 8+ years of experience and 100+ e-commerce builds, working as a white-label development partner for agencies and directly with D2C brands.",
   path: "/about",
 });
 const page = () => {

@@ -1,6 +1,6 @@
 // Per-page metadata helper. Next replaces (not merges) openGraph/twitter from the root layout,
 // so each page must carry its own title, url and image or shares/snippets show the homepage's.
-const OG_IMAGE = { url: "/brand/og.png", width: 1200, height: 630, alt: "Saravan — Freelance Shopify Developer, Bangalore" };
+const OG_IMAGE = { url: "/brand/og.jpg", width: 1200, height: 630, alt: "Saravana Krishna (Saravan) — Freelance Shopify Developer in India" };
 
 export function pageMeta({ title, description, path }) {
   return {
