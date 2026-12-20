@@ -4,11 +4,23 @@ import TestimonialSlider from "@/components/TestimonialSlider";
 import WorkingProcess from "@/components/WorkingProcess";
 import NikolasLayout from "@/layouts/NikolasLayout";
 import Faq from "@/components/Faq";
-export const metadata = {
-  title: "Shopify & Web Development Services for Agencies",
+import { faqData } from "@/utility/faqData";
+import { pageMeta } from "@/utility/seo";
+export const metadata = pageMeta({
+  title: "Shopify Development Services — Liquid Themes, CRO & Apps",
   description:
     "Custom Shopify theme development, Shopify CRO, Figma-to-Liquid builds, WordPress and React/Next.js development. Available as a white-label developer for agencies and as a direct partner for brands.",
-  alternates: { canonical: "/service" },
+  path: "/service",
+});
+
+const faqJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: faqData.map((q) => ({
+    "@type": "Question",
+    name: q.title,
+    acceptedAnswer: { "@type": "Answer", text: q.content },
+  })),
 };
 const page = () => {
   return (
@@ -52,6 +64,10 @@ const page = () => {
           </div>
       </div>
       {/* /Process */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
+      />
     </NikolasLayout>
   );
 };

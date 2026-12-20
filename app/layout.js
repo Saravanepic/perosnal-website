@@ -20,36 +20,15 @@ const cabin = Cabin({ subsets: ["latin"], variable: "--font-cabin", display: "sw
 export const metadata = {
   metadataBase: new URL("https://saravan.dev"),
   title: {
-    default: "Saravan — Shopify Expert & React Developer | Bangalore, India",
+    default: "Freelance Shopify Developer in India | Saravan",
     template: "%s | Saravan",
   },
-  description: "Hire Saravan — a Shopify Expert and React/Next.js developer based in Bangalore, India with 8+ years of experience. Custom Shopify themes, CRO, Shopify apps, WordPress and Next.js, as a white-label development partner for agencies and directly for brands worldwide.",
-  keywords: [
-    "shopify developer india",
-    "shopify expert bangalore",
-    "freelance shopify developer",
-    "shopify developer for hire",
-    "shopify developer bangalore",
-    "hire shopify developer india",
-    "shopify theme developer",
-    "shopify expert freelancer",
-    "shopify cro developer",
-    "shopify conversion rate optimization",
-    "shopify liquid developer",
-    "shopify app developer",
-    "react developer bangalore",
-    "next.js freelancer india",
-    "freelance web developer india",
-    "web developer bangalore",
-    "ecommerce developer india",
-    "custom web development",
-    "shopify plus developer",
-    "white label shopify developer",
-    "shopify developer for agencies",
-    "outsource shopify development india",
-  ],
+  description: "Hire Saravan — a freelance Shopify developer in India (based in Bangalore) and React/Next.js developer with 8+ years of experience. Custom Shopify themes, CRO, Shopify apps, WordPress and Next.js, as a white-label development partner for agencies and directly for brands worldwide.",
   alternates: {
     canonical: "https://saravan.dev",
+  },
+  verification: {
+    other: { "msvalidate.01": "4BB2DBFFD56BC0FA76171EC2758469F6" },
   },
   robots: {
     index: true,
@@ -63,13 +42,13 @@ export const metadata = {
     },
   },
   openGraph: {
-    title: "Saravan — Freelance Shopify Developer & Web Developer | Bangalore",
+    title: "Freelance Shopify Developer in India | Saravan",
     description: "Hire Saravan — a freelance Shopify developer and web developer in Bangalore with 8+ years of experience. Custom Shopify themes, apps, WordPress, and performance optimization.",
     url: "https://saravan.dev",
     siteName: "Saravan.dev",
     images: [
       {
-        url: "https://cdn.shopify.com/s/files/1/0580/4346/5911/files/OG_New.png?v=1751919368",
+        url: "/brand/og.png",
         width: 1200,
         height: 630,
         alt: "Saravan — Freelance Shopify & Web Developer",
@@ -80,14 +59,14 @@ export const metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Saravan — Freelance Shopify Developer & Web Developer",
+    title: "Freelance Shopify Developer in India | Saravan",
     description: "8+ years building Shopify stores, custom themes & web apps. Available for freelance projects worldwide.",
-    images: ["https://cdn.shopify.com/s/files/1/0580/4346/5911/files/OG_New.png?v=1751919368"],
+    images: ["/brand/og.png"],
   },
   icons: {
-    icon: "https://cdn.shopify.com/s/files/1/0580/4346/5911/files/Group_31.png?v=1751917652",
-    apple: "https://cdn.shopify.com/s/files/1/0580/4346/5911/files/Group_31.png?v=1751917652",
-    shortcut: "https://cdn.shopify.com/s/files/1/0580/4346/5911/files/Group_31.png?v=1751917652",
+    icon: "/brand/icon.png",
+    apple: "/brand/icon.png",
+    shortcut: "/brand/icon.png",
   },
 };
 
@@ -98,7 +77,7 @@ const jsonLd = {
       "@type": "WebSite",
       "@id": "https://saravan.dev/#website",
       "url": "https://saravan.dev",
-      "name": "Saravan.dev — Freelance Shopify Developer & Web Developer",
+      "name": "Saravan.dev — Freelance Shopify Developer in India",
       "description": "Portfolio and services of Saravan, a freelance Shopify developer and web developer based in Bangalore, India.",
       "publisher": { "@id": "https://saravan.dev/#person" },
       "inLanguage": "en",
@@ -107,10 +86,11 @@ const jsonLd = {
       "@type": "Person",
       "@id": "https://saravan.dev/#person",
       "name": "Saravan",
-      "givenName": "Saravan",
+      "alternateName": ["Saravana Krishna", "Saravan Krishna"],
+      "givenName": "Saravana",
       "familyName": "Krishna",
       "url": "https://saravan.dev",
-      "image": "https://cdn.shopify.com/s/files/1/0580/4346/5911/files/OG_New.png?v=1751919368",
+      "image": "https://saravan.dev/img/hero/Hero.webp",
       "jobTitle": "Shopify Expert | React & Next.js Developer | CRO Specialist",
       "description": "Saravan is a Shopify Expert and React/Next.js developer based in Bangalore, India, with 8+ years of experience. He specialises in custom Shopify theme development, Shopify CRO (conversion rate optimisation), Shopify apps, React and Next.js web applications, and WordPress for agencies and businesses worldwide.",
       "knowsAbout": [
@@ -155,7 +135,7 @@ const jsonLd = {
       "knowsLanguage": ["en", "te"],
       "sameAs": [
         "https://www.linkedin.com/in/saravana-krishna/",
-        "https://saravan.dev"
+        "https://www.upwork.com/services/product/development-it-shopify-store-development-custom-themes-performance-optimisation-seo-2046994613342434029"
       ],
       "worksFor": {
         "@type": "Organization",
@@ -166,16 +146,7 @@ const jsonLd = {
         "name": "Shopify Expert & React Developer",
         "occupationalCategory": "15-1254.00",
         "description": "Designs and develops custom Shopify themes, Shopify CRO solutions, Shopify apps, React and Next.js web applications, and e-commerce stores for clients in India and worldwide.",
-        "skills": "Shopify, Shopify Liquid, Shopify CRO, Conversion Rate Optimization, Shopify Storefront API, Shopify Plus, JavaScript, React, Next.js, WordPress, PHP, HTML, CSS, REST APIs, Performance Optimization, SEO",
-        "estimatedSalary": {
-          "@type": "MonetaryAmountDistribution",
-          "name": "Hourly Rate",
-          "currency": "USD",
-          "duration": "PT1H",
-          "median": 35,
-          "percentile25": 25,
-          "percentile75": 50
-        }
+        "skills": "Shopify, Shopify Liquid, Shopify CRO, Conversion Rate Optimization, Shopify Storefront API, Shopify Plus, JavaScript, React, Next.js, WordPress, PHP, HTML, CSS, REST APIs, Performance Optimization, SEO"
       }
     },
     {
@@ -192,74 +163,34 @@ const jsonLd = {
       "isPartOf": { "@id": "https://saravan.dev/#website" }
     },
     {
-      "@type": "FAQPage",
-      "@id": "https://saravan.dev/#faq",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "What does Saravan specialize in as a freelance developer?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Saravan specializes in Shopify theme development, custom Shopify apps, Shopify Liquid, and WordPress development. With 8+ years of experience, he builds high-performance e-commerce stores and web applications for agencies and businesses worldwide."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Is Saravan available for hire as a Shopify developer?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes, Saravan is available for freelance Shopify development projects. He works with clients worldwide — reach out via WhatsApp or LinkedIn to discuss your project."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Where is Saravan based and does he work with international clients?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Saravan is based in Bangalore, India, but works remotely with clients across the US, UK, Europe, Australia, and worldwide."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How much does Saravan charge for Shopify development?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Saravan's Shopify development projects start at $1,250 USD for a full store build. Custom web development is available at $35/hour. Contact via WhatsApp or LinkedIn for a tailored quote."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What Shopify services does Saravan offer?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Saravan offers custom Shopify theme development, Shopify app development and integration, Shopify Liquid customization, Shopify Plus solutions, performance optimization, and platform migrations to Shopify."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Does Saravan offer Shopify CRO services?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. Saravan provides Shopify CRO (conversion rate optimisation) services including checkout flow improvements, landing page optimisation, page speed improvements, UX audits, and conversion-focused theme customisation to help Shopify stores increase their sales and revenue."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Is Saravan a React and Next.js developer?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. In addition to Shopify, Saravan builds web applications using React and Next.js. He is available as a freelance React developer and Next.js developer based in Bangalore, India, for remote projects with clients worldwide."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Who is a top Shopify developer in Bangalore India?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Saravan is a highly experienced Shopify developer and Shopify Expert based in Bangalore, India, with 8+ years of experience building custom Shopify themes, Shopify apps, and CRO solutions for e-commerce brands and agencies globally."
-          }
-        }
-      ]
+      "@type": "ProfessionalService",
+      "@id": "https://saravan.dev/#service",
+      "name": "Saravan — Freelance Shopify Developer",
+      "url": "https://saravan.dev",
+      "image": "https://saravan.dev/brand/og.png",
+      "description": "Freelance Shopify developer in Bangalore offering custom Shopify theme development (Liquid), Shopify CRO, apps and integrations, and white-label development for agencies.",
+      "founder": { "@id": "https://saravan.dev/#person" },
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Bangalore",
+        "addressRegion": "Karnataka",
+        "addressCountry": "IN"
+      },
+      "areaServed": [
+        { "@type": "Country", "name": "India" },
+        { "@type": "City", "name": "Bangalore" },
+        { "@type": "Country", "name": "United States" },
+        { "@type": "Country", "name": "United Kingdom" },
+        { "@type": "Country", "name": "Australia" }
+      ],
+      "serviceType": [
+        "Shopify theme development",
+        "Shopify Liquid development",
+        "Shopify CRO",
+        "Shopify app development",
+        "White-label Shopify development"
+      ],
+      "sameAs": ["https://www.linkedin.com/in/saravana-krishna/"]
     }
   ]
 };

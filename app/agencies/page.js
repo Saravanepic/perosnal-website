@@ -1,17 +1,18 @@
 import Faq from "@/components/Faq";
 import NikolasLayout from "@/layouts/NikolasLayout";
 import Link from "next/link";
+import { pageMeta } from "@/utility/seo";
 
 const WA_LINK =
   "https://wa.me/919494962048?text=Hi%20Saravan%2C%20I%27m%20reaching%20out%20from%20an%20agency%20about%20white-label%20development";
 const CALENDLY_LINK = "https://calendly.com/saravan1996-krishna/15min";
 
-export const metadata = {
+export const metadata = pageMeta({
   title: "White-Label Shopify Developer for Agencies",
   description:
     "Outsource Shopify, WordPress and Next.js development to a white-label developer in India. NDA-friendly, Figma-to-Shopify builds, CRO and retainers from $1,200/month for 40 hours.",
-  alternates: { canonical: "/agencies" },
-};
+  path: "/agencies",
+});
 
 const capabilities = [
   {

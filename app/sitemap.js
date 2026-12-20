@@ -1,8 +1,11 @@
 const BASE_URL = "https://saravan.dev";
+const LAST_MODIFIED = new Date("2026-12-20");
 
 // Only real pages; template demo routes (blog, intro, *_single, ...) are noindexed and left out
 const routes = [
   { path: "", priority: 1 },
+  { path: "/shopify-developer-india", priority: 0.9 },
+  { path: "/shopify-developer-bangalore", priority: 0.8 },
   { path: "/agencies", priority: 0.9 },
   { path: "/service", priority: 0.9 },
   { path: "/portfolio", priority: 0.8 },
@@ -12,7 +15,7 @@ const routes = [
 export default function sitemap() {
   return routes.map(({ path, priority }) => ({
     url: `${BASE_URL}${path}`,
-    lastModified: new Date(),
+    lastModified: LAST_MODIFIED, // bump when page content really changes; new Date() tells crawlers everything changes every build
     changeFrequency: "monthly",
     priority,
   }));
