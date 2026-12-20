@@ -51,7 +51,7 @@ const Hero = () => {
                     <img src="img/hero/shape.png" alt="shape" />
                     <h3>About me</h3>
                     <p>
-                      I'm a <b>Shopify specialist and freelance web developer</b> with 8+ years of experience.
+                      I'm a <b><a href="/shopify-developer-india" style={{ color: "inherit", textDecoration: "none" }}>Shopify specialist and freelance web developer</a></b> with 8+ years of experience.
                       I build fast, conversion-focused stores and websites for agencies and brands, bridging design and code.
                     </p>
                   </div>

@@ -23,7 +23,7 @@ export const metadata = {
     default: "Freelance Shopify Developer in India | Saravan",
     template: "%s | Saravan",
   },
-  description: "Hire Saravan — a freelance Shopify developer in India (based in Bangalore) and React/Next.js developer with 8+ years of experience. Custom Shopify themes, CRO, Shopify apps, WordPress and Next.js, as a white-label development partner for agencies and directly for brands worldwide.",
+  description: "Freelance Shopify developer in India (Bangalore) with 8+ years and 100+ e-commerce builds for brands and agencies. Custom Liquid themes, CRO, Figma-to-Shopify.",
   alternates: {
     canonical: "https://saravan.dev",
   },
@@ -43,7 +43,7 @@ export const metadata = {
   },
   openGraph: {
     title: "Freelance Shopify Developer in India | Saravan",
-    description: "Hire Saravan (Saravana Krishna) — a freelance Shopify developer in India, based in Bangalore, with 8+ years of experience and 100+ e-commerce builds. Custom Liquid themes, CRO, apps, WordPress and full-stack web.",
+    description: "Hire Saravan (Saravana Krishna), a freelance Shopify developer in India with 8+ years and 100+ e-commerce builds for brands and agencies. Liquid themes, CRO, apps.",
     url: "https://saravan.dev",
     siteName: "Saravan.dev",
     images: [
@@ -60,7 +60,7 @@ export const metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Freelance Shopify Developer in India | Saravan",
-    description: "Freelance Shopify developer in India with 8+ years and 100+ e-commerce builds. Custom Liquid themes, CRO, Figma-to-Shopify and white-label work for agencies.",
+    description: "Freelance Shopify developer in India with 8+ years and 100+ e-commerce builds for brands and agencies. Custom Liquid themes, CRO, Figma-to-Shopify and white-label work for agencies.",
     images: ["/brand/og.jpg"],
   },
   icons: {
@@ -102,7 +102,7 @@ const jsonLd = {
       "url": "https://saravan.dev",
       "image": { "@id": "https://saravan.dev/#portrait" },
       "jobTitle": "Freelance Shopify Developer | React & Next.js Developer | CRO Specialist",
-      "description": "Saravan (Saravana Krishna) is a freelance Shopify developer in India, based in Bangalore, with 8+ years of experience and 100+ e-commerce builds. He specialises in custom Shopify theme development (Liquid), Shopify CRO, apps and integrations, and also builds full-stack React/Next.js applications and SaaS portals, WordPress sites, and offers technical consulting, for brands and agencies worldwide.",
+      "description": "Saravan (Saravana Krishna) is a freelance Shopify developer in India, based in Bangalore, with 8+ years of experience and 100+ e-commerce builds for brands and agencies. He specialises in custom Shopify theme development (Liquid), Shopify CRO, apps and integrations, and also builds full-stack React/Next.js applications and SaaS portals, WordPress sites, and offers technical consulting, for brands and agencies worldwide.",
       "knowsAbout": [
         "Freelance Shopify Development",
         "Shopify Theme Development",
@@ -165,7 +165,7 @@ const jsonLd = {
       "@id": "https://saravan.dev/#profilepage",
       "url": "https://saravan.dev",
       "name": "Saravana Krishna (Saravan) — Freelance Shopify Developer Portfolio",
-      "description": "Portfolio of Saravan (Saravana Krishna), a freelance Shopify developer in India, based in Bangalore, with 8+ years of experience and 100+ e-commerce builds delivered for clients worldwide.",
+      "description": "Portfolio of Saravan (Saravana Krishna), a freelance Shopify developer in India, based in Bangalore, with 8+ years of experience and 100+ e-commerce builds for brands and agencies worldwide.",
       "mainEntity": { "@id": "https://saravan.dev/#person" },
       "about": { "@id": "https://saravan.dev/#person" },
       "primaryImageOfPage": { "@id": "https://saravan.dev/#portrait" },

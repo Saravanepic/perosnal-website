@@ -67,27 +67,6 @@ const Footer = () => {
                       </a>
                     </li>
 
-                    <li>
-                      <a href="/shopify-developer-india">
-                        <span>Shopify Developer, India</span>
-                        <img
-                          className="sm_svg"
-                          src="img/svg/down_arrow.svg"
-                          alt=""
-                        />
-                      </a>
-                    </li>
-                    <li>
-                      <a href="/shopify-developer-bangalore">
-                        <span>Shopify Developer, Bangalore</span>
-                        <img
-                          className="sm_svg"
-                          src="img/svg/down_arrow.svg"
-                          alt=""
-                        />
-                      </a>
-                    </li>
-
                      <li>
                       <a href="https://www.upwork.com/services/product/development-it-shopify-store-development-custom-themes-performance-optimisation-seo-2046994613342434029?ref=project_share" target="_blank">
                         <span>Hire Me on Upwork</span>
