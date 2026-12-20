@@ -1,9 +1,11 @@
-export const metadata = {
-  title: "Portfolio — 100+ Shopify & Web Projects",
+import { pageMeta } from "@/utility/seo";
+
+export const metadata = pageMeta({
+  title: "Shopify Portfolio — 100+ Stores & Web Projects",
   description:
     "Selected Shopify, WordPress and custom web projects built by Saravan for D2C brands and agencies across the US, UK, Europe, Australia and India.",
-  alternates: { canonical: "/portfolio" },
-};
+  path: "/portfolio",
+});
 
 export default function Layout({ children }) {
   return children;

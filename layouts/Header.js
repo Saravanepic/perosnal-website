@@ -14,9 +14,9 @@ const Header = () => {
 
   const menus = [
     { id: 1, title: "home", href: "/" },
-    { id: 2, title: "about", href: "about" },
-    { id: 3, title: "service", href: "service" },
-    { id: 4, title: "portfolio", href: "portfolio" },
+    { id: 2, title: "about", href: "/about" },
+    { id: 3, title: "service", href: "/service" },
+    { id: 4, title: "portfolio", href: "/portfolio" },
     { id: 6, title: "agencies", href: "/agencies" },
     // { id: 5, title: "blog", href: "blog" },
     // { id: 5, title: "contact", href: "contact" },
