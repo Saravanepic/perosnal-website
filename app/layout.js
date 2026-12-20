@@ -91,9 +91,10 @@ const jsonLd = {
       "familyName": "Krishna",
       "url": "https://saravan.dev",
       "image": "https://saravan.dev/img/hero/Hero.webp",
-      "jobTitle": "Shopify Expert | React & Next.js Developer | CRO Specialist",
+      "jobTitle": "Freelance Shopify Developer | React & Next.js Developer | CRO Specialist",
       "description": "Saravan is a Shopify Expert and React/Next.js developer based in Bangalore, India, with 8+ years of experience. He specialises in custom Shopify theme development, Shopify CRO (conversion rate optimisation), Shopify apps, React and Next.js web applications, and WordPress for agencies and businesses worldwide.",
       "knowsAbout": [
+        "Freelance Shopify Development",
         "Shopify Theme Development",
         "Shopify CRO",
         "Conversion Rate Optimization",
