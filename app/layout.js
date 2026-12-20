@@ -48,7 +48,7 @@ export const metadata = {
     siteName: "Saravan.dev",
     images: [
       {
-        url: "/brand/og-v2.jpg",
+        url: "/brand/og-v3.jpg",
         width: 1200,
         height: 630,
         alt: "Saravana Krishna (Saravan) — Freelance Shopify Developer in India",
@@ -61,7 +61,7 @@ export const metadata = {
     card: "summary_large_image",
     title: "Freelance Shopify Developer in India | Saravan",
     description: "Freelance Shopify developer in India with 8+ years and 100+ e-commerce builds for brands and agencies. Custom Liquid themes, CRO, Figma-to-Shopify and white-label work for agencies.",
-    images: ["/brand/og-v2.jpg"],
+    images: ["/brand/og-v3.jpg"],
   },
   icons: {
     icon: "/brand/icon.png",
