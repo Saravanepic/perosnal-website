@@ -9,6 +9,7 @@ const routes = [
   { path: "/agencies", priority: 0.9 },
   { path: "/service", priority: 0.9 },
   { path: "/portfolio", priority: 0.8 },
+  { path: "/shopify-app-development", priority: 0.7 },
   { path: "/about", priority: 0.7 },
 ];
 
