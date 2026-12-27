@@ -527,54 +527,6 @@ const Portfolio = ({ noTitle = false }) => {
                <li>
                 <div className="list_inner">
                   <div className="image">
-                    <img src="img/portfolio/ojjsea.webp" alt="Ojjsea website screenshot" />
-                  </div>
-                  <div className="title_holder">
-                    <div className="left">
-                    <span className="tag">Shopify Website</span>
-                      <h3>
-                          Ojjsea
-                      </h3>
-                    </div>
-                    <div className="right">
-                      <Link href="https://ojjsea.myshopify.com/" target="_blank" aria-label="Visit Ojjsea" rel="noopener noreferrer">
-                        <img
-                          className="sm_svg"
-                          src="img/svg/down_arrow.svg"
-                          alt=""
-                        />
-                      </Link>
-                    </div>
-                  </div>
-                </div>
-              </li>
-              <li>
-                <div className="list_inner">
-                  <div className="image">
-                    <img src="img/portfolio/wtn.webp" alt="WeartoNext website screenshot" />
-                  </div>
-                  <div className="title_holder">
-                    <div className="left">
-                    <span className="tag">Shopify Website</span>
-                      <h3>
-                          WeartoNext
-                      </h3>
-                    </div>
-                    <div className="right">
-                      <Link href="https://weartonext.in/" target="_blank" aria-label="Visit WeartoNext" rel="noopener noreferrer">
-                        <img
-                          className="sm_svg"
-                          src="img/svg/down_arrow.svg"
-                          alt=""
-                        />
-                      </Link>
-                    </div>
-                  </div>
-                </div>
-              </li>
-              <li>
-                <div className="list_inner">
-                  <div className="image">
                     <img src="img/portfolio/ettetete.webp" alt="Ettetete website screenshot" />
                   </div>
                   <div className="title_holder">
@@ -620,6 +572,79 @@ const Portfolio = ({ noTitle = false }) => {
                   </div>
                 </div>
               </li>  
+              <li>
+                <div className="list_inner">
+                  <div className="image">
+                    <img src="img/portfolio/u-teal.webp" alt="U-Teal website screenshot" />
+                  </div>
+                  <div className="title_holder">
+                    <div className="left">
+                    <span className="tag">Wordpress Website</span>
+                      <h3>
+                          U-Teal
+                      </h3>
+                    </div>
+                    <div className="right">
+                      <Link href="https://u-teal.com/" target="_blank" aria-label="Visit U-Teal" rel="noopener noreferrer">
+                        <img
+                          className="sm_svg"
+                          src="img/svg/down_arrow.svg"
+                          alt=""
+                        />
+                      </Link>
+                    </div>
+                  </div>
+                </div>
+              </li>
+               {/* <li>
+                <div className="list_inner">
+                  <div className="image">
+                    <img src="img/portfolio/ojjsea.webp" alt="Ojjsea website screenshot" />
+                  </div>
+                  <div className="title_holder">
+                    <div className="left">
+                    <span className="tag">Shopify Website</span>
+                      <h3>
+                          Ojjsea
+                      </h3>
+                    </div>
+                    <div className="right">
+                      <Link href="https://ojjsea.myshopify.com/" target="_blank" aria-label="Visit Ojjsea" rel="noopener noreferrer">
+                        <img
+                          className="sm_svg"
+                          src="img/svg/down_arrow.svg"
+                          alt=""
+                        />
+                      </Link>
+                    </div>
+                  </div>
+                </div>
+              </li> */}
+              <li>
+                <div className="list_inner">
+                  <div className="image">
+                    <img src="img/portfolio/wtn.webp" alt="WeartoNext website screenshot" />
+                  </div>
+                  <div className="title_holder">
+                    <div className="left">
+                    <span className="tag">Shopify Website</span>
+                      <h3>
+                          WeartoNext
+                      </h3>
+                    </div>
+                    <div className="right">
+                      <Link href="https://weartonext.in/" target="_blank" aria-label="Visit WeartoNext" rel="noopener noreferrer">
+                        <img
+                          className="sm_svg"
+                          src="img/svg/down_arrow.svg"
+                          alt=""
+                        />
+                      </Link>
+                    </div>
+                  </div>
+                </div>
+              </li>
+             
             <li>
                 <div className="list_inner">
                   <div className="image">
