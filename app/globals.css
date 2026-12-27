@@ -339,3 +339,20 @@ html {
     transition: none;
   }
 }
+
+/* Hero: the keyword heading spans the full width, the personal intro sits under it */
+.nicolas_sm_hero .hero_text .left { width: 100%; }
+.nicolas_sm_hero .hero_text .left h1 { max-width: 900px; }
+.nicolas_sm_hero .hero_text .hero-intro {
+  font-family: var(--font-bebas);
+  font-size: 56px;
+  line-height: 1;
+  margin-top: 30px;
+}
+@media (max-width: 767px) {
+  .nicolas_sm_hero .hero_text .hero-intro { font-size: 32px; }
+}
+.nicolas_sm_hero .hero_text .left h1 .stroke_text { display: block; }
+.nicolas_sm_main_title .center a { color: inherit; text-decoration: underline; }
+.experience_in .right a { color: inherit; }
+.nicolas_sm_experience + .nicolas_sm_question { padding-top: 100px; }

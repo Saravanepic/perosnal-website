@@ -1,11 +1,15 @@
 const BASE_URL = "https://saravan.dev";
-const LAST_MODIFIED = new Date("2026-12-20");
+const LAST_MODIFIED = new Date("2026-12-27");
 
 // Only real pages; template demo routes (blog, intro, *_single, ...) are noindexed and left out
 const routes = [
   { path: "", priority: 1 },
   { path: "/shopify-developer-india", priority: 0.9 },
   { path: "/shopify-developer-bangalore", priority: 0.8 },
+  { path: "/wordpress-developer-india", priority: 0.8 },
+  { path: "/shopify-liquid-development", priority: 0.8 },
+  { path: "/shopify-theme-development", priority: 0.8 },
+  { path: "/white-label-wordpress-developer", priority: 0.8 },
   { path: "/agencies", priority: 0.9 },
   { path: "/service", priority: 0.9 },
   { path: "/portfolio", priority: 0.8 },

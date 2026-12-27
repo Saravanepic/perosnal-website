@@ -9,8 +9,11 @@ const Hero = () => {
             <div className="left">
               <h3 className="stroke_text hero-blur-in" style={{ "--d": "0s" }}>Hi there! 👋</h3>
               <h1 className="hero-blur-in" style={{ "--d": "0.15s" }}>
+                Freelance Shopify Developer
+                <span className="stroke_text"> in Bangalore, India</span>
+              </h1>
+              <p className="hero-intro hero-blur-in" style={{ "--d": "0.3s" }}>
                 <span className="inline_text">
-                  {/* Saravan Krishna */}
                   I'm Saravan
                   <span className="arrow">
                     <div className="wings">
@@ -23,13 +26,7 @@ const Hero = () => {
                     </div>
                   </span>
                 </span>
-              </h1>
-            </div>
-            <div className="right">
-              <h2 className="hero-blur-in" style={{ "--d": "0.3s" }}>
-                <span className="inline_text">Shopify &amp; Web<br/>developer</span>
-              </h2>
-              <h2 className="stroke_text hero-blur-in" style={{ "--d": "0.45s" }}>Based in Bangalore</h2>
+              </p>
             </div>
           </div>
           <div className="hero_scroll_title">

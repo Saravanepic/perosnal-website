@@ -39,6 +39,7 @@ const capabilities = [
     title: "WordPress & WooCommerce",
     desc: "Theme builds, page-builder sites and WooCommerce stores for clients outside Shopify.",
     tag: "WordPress",
+    href: "/white-label-wordpress-developer",
   },
   {
     title: "React & Next.js",
@@ -137,7 +138,13 @@ const page = () => {
                     <p>{item.desc}</p>
                   </div>
                   <div className="right">
-                    <span>{item.tag}</span>
+                    {item.href ? (
+                      <Link href={item.href} aria-label={item.title}>
+                        <span>{item.tag}</span>
+                      </Link>
+                    ) : (
+                      <span>{item.tag}</span>
+                    )}
                   </div>
                 </div>
               ))}

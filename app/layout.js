@@ -20,10 +20,10 @@ const cabin = Cabin({ subsets: ["latin"], variable: "--font-cabin", display: "sw
 export const metadata = {
   metadataBase: new URL("https://saravan.dev"),
   title: {
-    default: "Freelance Shopify Developer in India | Saravan",
+    default: "Freelance Shopify & WordPress Developer in India | Saravan",
     template: "%s | Saravan",
   },
-  description: "Freelance Shopify developer in India (Bangalore) with 8+ years and 100+ e-commerce builds for brands and agencies. Custom Liquid themes, CRO, Figma-to-Shopify.",
+  description: "Freelance Shopify and WordPress developer in Bangalore, India: 8+ years, 100+ e-commerce builds. Liquid themes, CRO, Figma-to-Shopify, WooCommerce.",
   alternates: {
     canonical: "https://saravan.dev",
   },
@@ -42,7 +42,7 @@ export const metadata = {
     },
   },
   openGraph: {
-    title: "Freelance Shopify Developer in India | Saravan",
+    title: "Freelance Shopify & WordPress Developer in India | Saravan",
     description: "Hire Saravan (Saravana Krishna), a freelance Shopify developer in India with 8+ years and 100+ e-commerce builds for brands and agencies. Liquid themes, CRO, apps.",
     url: "https://saravan.dev",
     siteName: "Saravan.dev",
@@ -59,7 +59,7 @@ export const metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Freelance Shopify Developer in India | Saravan",
+    title: "Freelance Shopify & WordPress Developer in India | Saravan",
     description: "Freelance Shopify developer in India with 8+ years and 100+ e-commerce builds for brands and agencies. Custom Liquid themes, CRO, Figma-to-Shopify and white-label work for agencies.",
     images: ["/brand/og-v2.jpg"],
   },
@@ -200,6 +200,8 @@ const jsonLd = {
         "Shopify Liquid development",
         "Shopify CRO",
         "Shopify app development",
+        "WordPress development",
+        "WooCommerce development",
         "White-label Shopify development"
       ],
       "sameAs": ["https://www.linkedin.com/in/saravana-krishna/"]

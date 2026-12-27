@@ -1,9 +1,9 @@
-# Saravan (Saravana Krishna) — Freelance Shopify Developer in India
+# Saravan (Saravana Krishna) — Freelance Shopify & WordPress Developer in India
 
-> Saravan is a freelance Shopify developer based in Bangalore, India, working remotely with D2C brands and agencies across India, the US, UK, Europe and Australia. 8+ years of experience and 100+ e-commerce builds for brands and agencies. Also builds full-stack web apps (React/Next.js, SaaS portals), WordPress sites, and offers technical consulting. Also known as Saravana Krishna.
+> Saravan is a freelance Shopify and WordPress developer based in Bangalore, India, working remotely with D2C brands and agencies across India, the US, UK, Europe and Australia. 8+ years of experience and 100+ e-commerce builds for brands and agencies. Also builds full-stack web apps (React/Next.js, SaaS portals), WordPress sites, and offers technical consulting. Also known as Saravana Krishna.
 
 ## Also searched as
-freelance Shopify developer in India, Shopify freelancer India, hire a Shopify developer in India, freelance Shopify expert, Shopify Liquid developer India, Shopify developer Bangalore, Figma to Shopify developer, white-label Shopify developer for agencies, Shopify CRO expert India
+freelance Shopify developer in India, Shopify freelancer India, hire a Shopify developer in India, freelance Shopify expert, Shopify Liquid developer India, Shopify developer Bangalore, Figma to Shopify developer, white-label Shopify developer for agencies, Shopify CRO expert India, freelance WordPress developer India, WooCommerce developer Bangalore, Shopify theme developer, Shopify app developer, white-label WordPress developer
 
 ## Key facts
 - Name: Saravana Krishna, known professionally as Saravan
@@ -11,7 +11,7 @@ freelance Shopify developer in India, Shopify freelancer India, hire a Shopify d
 - Role: Freelance Shopify developer; full-stack (React/Next.js) developer; WordPress developer; technical consultant
 - Location: Bangalore (Bengaluru), Karnataka, India. Works remotely.
 - Experience: 8+ years in web development; 100+ e-commerce builds for brands and agencies
-- Pricing (USD): full Shopify store builds from $1,250; custom development $35/hour; agency retainers from $1,200/month for 40 hours
+- Pricing (USD): full Shopify store builds from $1,250; WordPress websites from $950; custom development $35/hour; agency retainers from $1,200/month for 40 hours
 - Response time: within 24 hours
 - Website: https://saravan.dev
 - LinkedIn: https://www.linkedin.com/in/saravana-krishna/
@@ -30,8 +30,13 @@ freelance Shopify developer in India, Shopify freelancer India, hire a Shopify d
 ## Pages
 - [Shopify developer in India](https://saravan.dev/shopify-developer-india): services, pricing and FAQ for Indian brands
 - [Shopify developer in Bangalore](https://saravan.dev/shopify-developer-bangalore): services, pricing and FAQ for Bangalore clients
+- [WordPress developer in India](https://saravan.dev/wordpress-developer-india): WordPress and WooCommerce websites, pricing and FAQ
+- [Shopify Liquid development](https://saravan.dev/shopify-liquid-development): custom sections, metafields and theme fixes
+- [Shopify theme development](https://saravan.dev/shopify-theme-development): custom and ready-made theme builds
+- [Shopify app development](https://saravan.dev/shopify-app-development): a supplier-sync app case study
 - [Services](https://saravan.dev/service): full list of services and FAQ
 - [White-label development for agencies](https://saravan.dev/agencies): retainers, NDA, process and FAQ
+- [White-label WordPress developer](https://saravan.dev/white-label-wordpress-developer): WordPress and WooCommerce development for agencies under NDA
 - [Portfolio](https://saravan.dev/portfolio): selected Shopify, WordPress and web projects
 - [About](https://saravan.dev/about): background and experience
 
