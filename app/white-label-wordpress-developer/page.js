@@ -2,8 +2,8 @@ import ServiceLanding from "@/components/ServiceLanding";
 import { pageMeta } from "@/utility/seo";
 
 export const metadata = pageMeta({
-  title: "White-Label WordPress Developer for Agencies",
-  description: "White-label WordPress and WooCommerce development for agencies: NDA signed, monthly retainers or fixed quotes per project.",
+  title: "WordPress Development Partner for Agencies",
+  description: "WordPress and WooCommerce development partner for agencies: overflow builds and support under your brand, NDA signed.",
   path: "/white-label-wordpress-developer",
 });
 
@@ -11,10 +11,10 @@ export default function Page() {
   return (
     <ServiceLanding
       path="/white-label-wordpress-developer"
-      name={"White-label WordPress development for agencies"}
+      name={"WordPress development partner for agencies"}
       heading={[
-  "White-label WordPress",
-  "developer"
+  "WordPress development",
+  "partner for agencies"
 ]}
       label={"For agencies"}
       intro={"WordPress and WooCommerce development under your agency's name. You keep the client relationship and I do the build, with an NDA signed before I see any client material."}

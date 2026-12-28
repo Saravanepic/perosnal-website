@@ -13,9 +13,9 @@ const WA_LINK =
 const CALENDLY_LINK = "https://calendly.com/saravan1996-krishna/15min";
 
 export const metadata = pageMeta({
-  title: "White-Label Shopify Developer for Agencies",
+  title: "Shopify Developer Partner for Agencies",
   description:
-    "White-label Shopify, WordPress and Next.js developer in India for agencies. NDA-friendly, Figma-to-Shopify, CRO. Monthly retainers or fixed quotes.",
+    "Senior Shopify developer partner for agencies: overflow theme, CRO and Figma-to-Shopify work, plus WordPress and Next.js. NDA-friendly.",
   path: "/agencies",
 });
 
@@ -90,6 +90,21 @@ const agencyFaq = [
     title: "What do you need from us to get started?",
     content:
       "Designs (Figma, XD or a reference site), store or staging access, and the scope. I'll confirm the plan, the timeline and any questions before writing code.",
+  },
+  {
+    id: 6,
+    title: "How long does a project take?",
+    content: "A Shopify store build of 5 to 7 pages takes 1 to 2 weeks. Larger scopes get a timeline with the fixed quote, agreed before work starts.",
+  },
+  {
+    id: 7,
+    title: "How are revisions handled?",
+    content: "Revision rounds are agreed with the scope before I start, so you can set the right expectation with your client.",
+  },
+  {
+    id: 8,
+    title: "What support do you give after launch?",
+    content: "Project work includes 2 weeks of post-launch support. Ongoing maintenance can run on a retainer.",
   },
 ];
 
@@ -166,7 +181,7 @@ const page = () => {
           <div className="ag-grid ag-paper" />
           <div className="ag-circle" />
           <div className="ag-intro">
-            <h1>White-label Shopify developer for agencies</h1>
+            <h1>Your senior Shopify developer partner for overflow theme &amp; CRO work</h1>
             <p>Extra development capacity for design, marketing and Shopify agencies. You win and manage the client, I build it under your name, on time and to spec.</p>
             <div className="ag-cta">
               <a className="btn" href={CALENDLY_LINK} target="_blank" rel="noopener noreferrer">Book a call</a>
@@ -174,7 +189,7 @@ const page = () => {
             </div>
           </div>
           <div className="ag-word" aria-hidden="true">
-            {[..."White-label"].map((ch, i) => <span key={i} style={{ animationDelay: `${0.1 + i * 0.05}s` }}>{ch}</span>)}
+            {[..."Overflow"].map((ch, i) => <span key={i} style={{ animationDelay: `${0.1 + i * 0.05}s` }}>{ch}</span>)}
           </div>
           <div className="ag-draft" aria-hidden="true">
             <div className="ag-win"><div className="ag-url">your-agency.com/client-store</div><div className="ag-rule" /></div>
@@ -287,7 +302,7 @@ const page = () => {
             "@context": "https://schema.org",
             "@type": "Service",
             "@id": "https://saravan.dev/agencies#service",
-            name: "White-label Shopify development for agencies",
+            name: "Shopify developer partner for agencies",
             serviceType: "White-label Shopify development",
             url: "https://saravan.dev/agencies",
             provider: { "@id": "https://saravan.dev/#person" },

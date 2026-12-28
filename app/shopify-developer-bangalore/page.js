@@ -221,7 +221,7 @@ const page = () => {
                 See the work in the <Link href="/portfolio">Shopify portfolio</Link>,
                 browse the full list of <Link href="/service">services</Link>, or
                 read about <Link href="/about">my background</Link>. Outside Bangalore? I work with brands <Link href="/shopify-developer-india">across India</Link>. Agencies can
-                use me as a <Link href="/agencies">white-label developer</Link>.
+                use me as a <Link href="/agencies">development partner</Link>.
               </p>
             </div>
             <div className="right">

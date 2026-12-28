@@ -12,7 +12,7 @@ const AgencyTeaser = () => {
             <div className="center">
               <p>
                 Running a design or marketing agency? I work as your
-                white-label Shopify &amp; web developer, so you can take on
+                Shopify &amp; web development partner, so you can take on
                 more clients without hiring.
               </p>
             </div>

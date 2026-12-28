@@ -109,7 +109,7 @@ const ServiceLanding = ({ path, name, heading, label, intro, items, workLabel, w
             <div className="center">
               <p>
                 More in the <Link href="/portfolio">portfolio</Link>. Agencies can
-                use me as a <Link href="/agencies">white-label developer</Link>.
+                use me as a <Link href="/agencies">development partner</Link>.
               </p>
             </div>
             <div className="right">

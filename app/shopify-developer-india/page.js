@@ -354,7 +354,7 @@ const page = () => {
               <div className="si-line">
                 <span className="si-tick" aria-hidden="true">✓</span>
                 <h3>Agency retainer</h3><b><Local>$1,200/mo</Local></b>
-                <p>40 hours of development a month. <Link href="/agencies">White-label for agencies</Link></p>
+                <p>40 hours of development a month. <Link href="/agencies">Partner plans for agencies</Link></p>
               </div>
               <a className="si-pay" href={WA_LINK} target="_blank" rel="noopener noreferrer" aria-label="Let's talk on WhatsApp">
                 <span className="wait" aria-hidden="true">Completing order…</span>
@@ -377,7 +377,7 @@ const page = () => {
               Browse the <Link href="/portfolio">Shopify portfolio</Link>, the full{" "}
               <Link href="/service">services list</Link>, or my <Link href="/about">background</Link>. Based in
               Bangalore? See <Link href="/shopify-developer-bangalore">Shopify developer in Bangalore</Link>.
-              Agencies: <Link href="/agencies">white-label development</Link>.
+              Agencies: <Link href="/agencies">development partner</Link>.
             </p>
           </div>
         </section>
