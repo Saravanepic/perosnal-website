@@ -356,3 +356,11 @@ html {
 .nicolas_sm_main_title .center a { color: inherit; text-decoration: underline; }
 .experience_in .right a { color: inherit; }
 .nicolas_sm_experience + .nicolas_sm_question { padding-top: 100px; }
+
+/* homepage proof line and call link under the hero name */
+.nicolas_sm_hero .hero-proof { margin-top: 14px; font-size: 15px; }
+.nicolas_sm_hero .hero-book { margin-top: 8px; position: relative; z-index: 5; }
+.nicolas_sm_hero .hero-book a { color: #fff; font-weight: 600; text-decoration: underline; text-decoration-color: #ffc04a; text-underline-offset: 4px; }
+
+/* inline links in landing and homepage rows were browser blue on the dark background */
+.nicolas_sm_experience .center p a { color: #ffc04a; text-decoration: underline; text-underline-offset: 3px; }

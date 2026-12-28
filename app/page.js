@@ -2,6 +2,7 @@
 import About from "@/components/About";
 import Blog from "@/components/Blog";
 import Hero from "@/components/Hero";
+import HomePaths from "@/components/HomePaths";
 import LiquidBubble from "@/components/LiquidBubble";
 import Partners from "@/components/Partners";
 import Portfolio from "@/components/Portfolio";
@@ -43,6 +44,7 @@ const page = () => {
       {/* /Partners */}
       {/* Pricing */}
       <Pricing />
+      <HomePaths />
       {/* /Pricing */}
       {/* Blog */}
       {/* <Blog /> */}

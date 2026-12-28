@@ -27,6 +27,12 @@ const Hero = () => {
                   </span>
                 </span>
               </p>
+              <p className="hero-proof hero-blur-in" style={{ "--d": "0.4s" }}>
+                Shopify Plus, CRO &amp; agency partner · 100+ builds · 8+ years
+              </p>
+              <p className="hero-book hero-blur-in" style={{ "--d": "0.45s" }}>
+                <a href="https://calendly.com/saravan1996-krishna/15min" target="_blank" rel="noopener noreferrer">Book a 15-minute call</a>
+              </p>
             </div>
           </div>
           <div className="hero_scroll_title">
