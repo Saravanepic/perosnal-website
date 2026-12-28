@@ -67,3 +67,5 @@ Thumbs.db
 *.launch
 .settings/
 *.sublime-workspace
+# local design mockups
+/design-previews/
