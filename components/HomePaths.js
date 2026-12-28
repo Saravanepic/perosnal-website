@@ -5,8 +5,9 @@ import Link from "next/link";
 const rows = [
   { title: "For brands", desc: <>Store builds, redesigns and fixes. See the <Link href="/portfolio">portfolio</Link> and <Link href="/service">services</Link>.</>, href: "/portfolio", tag: "See work" },
   { title: "For agencies", desc: "Overflow theme and CRO work under your brand. 15+ projects delivered with a single agency partner.", href: "/agencies", tag: "Partner plans" },
-  { title: "Shopify services", desc: <><Link href="/shopify-theme-development">Theme development</Link> and <Link href="/shopify-liquid-development">Liquid work</Link>, plus an <Link href="/shopify-ai-readiness-audit">AI-ready store audit</Link>.</>, href: "/service", tag: "All services" },
-  { title: "India", desc: <>Remote across India, based in <Link href="/shopify-developer-bangalore">Bangalore</Link>.</>, href: "/shopify-developer-india", tag: "All India" },
+  { title: "Shopify services", desc: <><Link href="/shopify-plus-developer">Shopify Plus</Link>, <Link href="/shopify-cro-optimization">CRO</Link>, <Link href="/shopify-speed-optimization">speed</Link> and <Link href="/shopify-migration">migration</Link>, plus an <Link href="/shopify-ai-readiness-audit">AI-ready store audit</Link>.</>, href: "/shopify-developer-cost", tag: "What it costs" },
+  { title: "USA", desc: <><Link href="/shopify-developer-california">California</Link>, <Link href="/shopify-developer-new-york">New York</Link>, <Link href="/shopify-developer-florida">Florida</Link>, <Link href="/shopify-developer-texas">Texas</Link></>, href: "/shopify-developer-california", tag: "Remote" },
+  { title: "India", desc: <><Link href="/shopify-developer-bangalore">Bangalore</Link>, <Link href="/shopify-developer-delhi">Delhi NCR</Link>, <Link href="/shopify-developer-mumbai">Mumbai</Link>, <Link href="/shopify-developer-surat">Surat</Link>, <Link href="/shopify-developer-jaipur">Jaipur</Link>, <Link href="/shopify-developer-hyderabad">Hyderabad</Link></>, href: "/shopify-developer-india", tag: "All India" },
 ];
 
 const jsonLd = {
