@@ -3,7 +3,7 @@ import { pageMeta } from "@/utility/seo";
 
 export const metadata = pageMeta({
   title: "Shopify Liquid Developer \u2014 Custom Sections & Fixes",
-  description: "Freelance Shopify Liquid developer for custom sections, metafield features, theme bug fixes and app code clean-up. Work directly with me, $35/hour.",
+  description: "Freelance Shopify Liquid developer for custom sections, metafield features, theme bug fixes and app code clean-up. Work directly with me.",
   path: "/shopify-liquid-development",
 });
 

@@ -3,7 +3,7 @@ import { pageMeta } from "@/utility/seo";
 
 export const metadata = pageMeta({
   title: "White-Label WordPress Developer for Agencies",
-  description: "White-label WordPress and WooCommerce development for agencies: NDA signed, retainers from $1,200/month for 40 hours, or fixed quotes per project.",
+  description: "White-label WordPress and WooCommerce development for agencies: NDA signed, monthly retainers or fixed quotes per project.",
   path: "/white-label-wordpress-developer",
 });
 

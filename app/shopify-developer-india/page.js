@@ -1,3 +1,4 @@
+import Local from "@/components/Local";
 import Motion from "@/components/story/Motion";
 import { pageMeta } from "@/utility/seo";
 import { testimonialData } from "@/utility/testimonials";
@@ -347,12 +348,12 @@ const page = () => {
               </div>
               <div className="si-line">
                 <span className="si-tick" aria-hidden="true">✓</span>
-                <h3>Custom development</h3><b>$35/hr</b>
+                <h3>Custom development</h3><b><Local>$35/hr</Local></b>
                 <p>Custom app development, API integration and performance work.</p>
               </div>
               <div className="si-line">
                 <span className="si-tick" aria-hidden="true">✓</span>
-                <h3>Agency retainer</h3><b>$1,200/mo</b>
+                <h3>Agency retainer</h3><b><Local>$1,200/mo</Local></b>
                 <p>40 hours of development a month. <Link href="/agencies">White-label for agencies</Link></p>
               </div>
               <a className="si-pay" href={WA_LINK} target="_blank" rel="noopener noreferrer" aria-label="Let's talk on WhatsApp">
@@ -369,7 +370,7 @@ const page = () => {
             {faq.map((q) => (
               <details key={q.id} open={q.id === 1}>
                 <summary><h3>{q.title}</h3></summary>
-                <p>{q.content}</p>
+                <p><Local>{q.content}</Local></p>
               </details>
             ))}
             <p className="more">

@@ -1,3 +1,4 @@
+import Local from "@/components/Local";
 import Link from "next/link";
 const AgencyTeaser = () => {
   return (
@@ -42,7 +43,7 @@ const AgencyTeaser = () => {
                   <p>40 dev hours a month to use across any of your clients.</p>
                 </div>
                 <div className="right">
-                  <span>From $1,200/mo</span>
+                  <span><Local>From $1,200/mo</Local></span>
                 </div>
               </div>
               <div className="list_inner">

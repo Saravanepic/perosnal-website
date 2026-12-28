@@ -1,4 +1,5 @@
 "use client";
+import Local from "@/components/Local";
 import { useState } from "react";
 
 import { faqData } from "@/utility/faqData";
@@ -34,7 +35,7 @@ const Faq = ({ limit = 10, data = faqData }) => {
                 className="accordion_content"
                 style={{ display: active == item.id ? "block" : "none" }}
               >
-                <p>{item.content}</p>
+                <p><Local>{item.content}</Local></p>
               </div>
             </div>
           )

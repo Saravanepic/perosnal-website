@@ -1,3 +1,4 @@
+import Local from "@/components/Local";
 import Link from "next/link";
 
 const Pricing = () => {
@@ -149,7 +150,7 @@ const Pricing = () => {
                       <div className="info">
                         <h3 className="plan">Custom Development</h3>
                         <h3 className="price">
-                          <span>Starts @</span> $35<span>/ hour</span>
+                          <span>Starts @</span> <Local>$35</Local><span>/ hour</span>
                         </h3>
                       </div>
                       <div className="features">

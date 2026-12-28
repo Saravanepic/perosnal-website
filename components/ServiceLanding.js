@@ -1,3 +1,4 @@
+import Local from "@/components/Local";
 import Faq from "@/components/Faq";
 import NikolasLayout from "@/layouts/NikolasLayout";
 import Link from "next/link";
@@ -47,7 +48,7 @@ const ServiceLanding = ({ path, name, heading, label, intro, items, workLabel, w
                 <p>{item.title}</p>
               </div>
               <div className="center">
-                <p>{item.desc}</p>
+                <p><Local>{item.desc}</Local></p>
               </div>
               <div className="right">
                 {item.url ? (
@@ -84,7 +85,7 @@ const ServiceLanding = ({ path, name, heading, label, intro, items, workLabel, w
               <span>// {label}</span>
             </div>
             <div className="center">
-              <p>{intro}</p>
+              <p><Local>{intro}</Local></p>
             </div>
             <div className="right">
               <Link

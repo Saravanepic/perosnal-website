@@ -1,3 +1,4 @@
+import Local from "@/components/Local";
 import AgencyMotion from "@/components/story/AgencyMotion";
 import { pageMeta } from "@/utility/seo";
 import { IBM_Plex_Sans, Unbounded } from "next/font/google";
@@ -14,7 +15,7 @@ const CALENDLY_LINK = "https://calendly.com/saravan1996-krishna/15min";
 export const metadata = pageMeta({
   title: "White-Label Shopify Developer for Agencies",
   description:
-    "White-label Shopify, WordPress and Next.js developer in India for agencies. NDA-friendly, Figma-to-Shopify, CRO. Retainers from $1,200/month.",
+    "White-label Shopify, WordPress and Next.js developer in India for agencies. NDA-friendly, Figma-to-Shopify, CRO. Monthly retainers or fixed quotes.",
   path: "/agencies",
 });
 
@@ -240,8 +241,8 @@ const page = () => {
             {plans.map((plan) => (
               <article className="ag-plan" key={plan.name}>
                 <h3>{plan.name}</h3>
-                <p className="price"><small>{plan.from}</small>{plan.price} <small>{plan.unit}</small></p>
-                <ul>{plan.features.map((f) => <li key={f}>{f}</li>)}</ul>
+                <p className="price"><small>{plan.from}</small><Local>{plan.price}</Local> <small>{plan.unit}</small></p>
+                <ul>{plan.features.map((f) => <li key={f}><Local>{f}</Local></li>)}</ul>
                 <a className="btn" href={plan.href} target={plan.href.startsWith("http") ? "_blank" : undefined} rel="noopener noreferrer">{plan.cta}</a>
               </article>
             ))}
@@ -254,7 +255,7 @@ const page = () => {
             {agencyFaq.map((q) => (
               <details key={q.id} open={q.id === 1}>
                 <summary><h3>{q.title}</h3></summary>
-                <p>{q.content}</p>
+                <p><Local>{q.content}</Local></p>
               </details>
             ))}
           </div>

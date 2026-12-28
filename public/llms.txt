@@ -11,7 +11,7 @@ freelance Shopify developer in India, Shopify freelancer India, hire a Shopify d
 - Role: Freelance Shopify developer; full-stack (React/Next.js) developer; WordPress developer; technical consultant
 - Location: Bangalore (Bengaluru), Karnataka, India. Works remotely.
 - Experience: 8+ years in web development; 100+ e-commerce builds for brands and agencies
-- Pricing (USD): full Shopify store builds from $1,250; WordPress websites from $950; custom development $35/hour; agency retainers from $1,200/month for 40 hours
+- Pricing (USD): full Shopify store builds from $1,250; WordPress websites from $950; custom development $35/hour ($45/hour for US and UK clients); agency retainers from $1,200/month for 40 hours ($1,600 for US and UK)
 - Response time: within 24 hours
 - Website: https://saravan.dev
 - LinkedIn: https://www.linkedin.com/in/saravana-krishna/
@@ -48,7 +48,7 @@ Saravan (Saravana Krishna) is a freelance Shopify developer in Bangalore, India,
 Yes. Saravan takes one-off tasks (custom sections, speed fixes, bug fixes) as well as full store builds from $1,250, working directly with clients and replying within 24 hours.
 
 **Does Saravan work with agencies?**
-Yes. White-label Shopify, WordPress and Next.js development under NDA, on retainer (from $1,200/month for 40 hours) or per project.
+Yes. White-label Shopify, WordPress and Next.js development under NDA, on retainer (from $1,200/month for 40 hours; $1,600 for US and UK) or per project.
 
 ## Contact
 - WhatsApp: https://wa.me/919494962048
