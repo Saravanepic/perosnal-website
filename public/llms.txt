@@ -49,6 +49,9 @@ freelance Shopify developer in India, Shopify freelancer India, hire a Shopify d
 - [Shopify developer jaipur](https://saravan.dev/shopify-developer-jaipur)
 - [Shopify developer hyderabad](https://saravan.dev/shopify-developer-hyderabad)
 - [AI-ready Shopify audit and setup](https://saravan.dev/shopify-ai-readiness-audit): product data, structured data and AI channel setup
+- [Page builder websites](https://saravan.dev/website-builder-development): sites your team can edit
+- [Figma to HTML](https://saravan.dev/figma-to-html-development): front-end development from designs
+- [Custom apps and JavaScript](https://saravan.dev/custom-web-app-development): web apps and integrations
 - [Services](https://saravan.dev/service): full list of services and FAQ
 - [White-label development for agencies](https://saravan.dev/agencies): retainers, NDA, process and FAQ
 - [White-label WordPress developer](https://saravan.dev/white-label-wordpress-developer): WordPress and WooCommerce development for agencies under NDA

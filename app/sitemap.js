@@ -28,6 +28,9 @@ const routes = [
   { path: "/shopify-developer-jaipur", priority: 0.8 },
   { path: "/shopify-developer-hyderabad", priority: 0.8 },
   { path: "/portfolio", priority: 0.8 },
+  { path: "/website-builder-development", priority: 0.7 },
+  { path: "/figma-to-html-development", priority: 0.7 },
+  { path: "/custom-web-app-development", priority: 0.7 },
   { path: "/shopify-app-development", priority: 0.7 },
   { path: "/about", priority: 0.7 },
 ];
