@@ -20,7 +20,7 @@ const servicePages = [
 export const metadata = pageMeta({
   title: "Shopify Development Services — Liquid Themes, CRO & Apps",
   description:
-    "Custom Shopify theme development, Shopify CRO, Figma-to-Liquid builds, WordPress and React/Next.js development. Available as a white-label developer for agencies and as a direct partner for brands.",
+    "Shopify theme development, CRO, Figma-to-Liquid, WordPress and React/Next.js, by a freelance developer in India. Direct for brands, white-label for agencies.",
   path: "/service",
 });
 
@@ -42,10 +42,10 @@ const page = () => {
         <div className="container">
           <div className="page_title_in">
             <h1>
-              <span className="underline">Specialized in</span>
-              <span className="stroke_text"> website Development </span>and{" "}
-              <span className="stroke_text">ecommerce </span>
-              <span className="underline">systems</span>
+              <span className="underline">Shopify</span>
+              <span className="stroke_text"> and WordPress </span>
+              <span className="underline">development </span>
+              <span className="stroke_text">services</span>
             </h1>
           </div>
         </div>

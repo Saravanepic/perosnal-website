@@ -11,7 +11,7 @@ const WA_LINK =
 export const metadata = pageMeta({
   title: "Shopify App Development: Custom Apps for Founders",
   description:
-    "A custom Shopify app that imports supplier products, keeps price and stock in sync, and sends paid orders to the supplier. Built solo, from design to App Store prep. Open to custom Shopify app development projects.",
+    "Custom Shopify app development: supplier product import, price and stock sync, and order forwarding, built solo from design to App Store prep.",
   path: "/shopify-app-development",
 });
 

@@ -15,7 +15,7 @@ const CALENDLY_LINK = "https://calendly.com/saravan1996-krishna/15min";
 export const metadata = pageMeta({
   title: "Hire a Shopify Developer in India — Remote, Liquid & CRO",
   description:
-    "Hire a freelance Shopify developer for your Indian D2C brand or agency. 8+ years, 100+ e-commerce builds. Liquid themes, CRO, Figma-to-Shopify. Stores from $1,250.",
+    "Hire a freelance Shopify developer in India: 8+ years, 100+ e-commerce builds. Liquid themes, CRO, Figma-to-Shopify. Stores from $1,250.",
   path: "/shopify-developer-india",
 });
 

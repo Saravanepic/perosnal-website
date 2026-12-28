@@ -1,5 +1,5 @@
 const BASE_URL = "https://saravan.dev";
-const LAST_MODIFIED = new Date("2026-12-27");
+const LAST_MODIFIED = new Date("2026-12-28");
 
 // Only real pages; template demo routes (blog, intro, *_single, ...) are noindexed and left out
 const routes = [

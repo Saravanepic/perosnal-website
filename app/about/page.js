@@ -9,7 +9,7 @@ import { pageMeta } from "@/utility/seo";
 export const metadata = pageMeta({
   title: "About — Freelance Shopify Developer in Bangalore",
   description:
-    "Saravan (Saravana Krishna) is a freelance Shopify developer in Bangalore, India with 8+ years and 100+ e-commerce builds. White-label for agencies; direct for D2C brands.",
+    "Saravan (Saravana Krishna), freelance Shopify developer in Bangalore, India: 8+ years, 100+ e-commerce builds, for D2C brands and agencies.",
   path: "/about",
 });
 const page = () => {
@@ -23,7 +23,7 @@ const page = () => {
               <span className="stroke_text">Hi from </span>
               <span className="underline">Saravan,</span>{" "}
               <span className="stroke_text">a </span>
-              <span className="underline">Web developer </span>
+              <span className="underline">Shopify developer </span>
             </h1>
           </div>
         </div>

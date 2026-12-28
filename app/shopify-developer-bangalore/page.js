@@ -8,9 +8,9 @@ const WA_LINK =
 const CALENDLY_LINK = "https://calendly.com/saravan1996-krishna/15min";
 
 export const metadata = pageMeta({
-  title: "Freelance Shopify Developer in Bangalore — Liquid, Themes & CRO",
+  title: "Freelance Shopify Developer in Bangalore — Liquid & CRO",
   description:
-    "Hire a freelance Shopify developer in Bangalore: 8+ years, 100+ e-commerce builds for brands and agencies. Liquid themes, CRO, Figma-to-Shopify. Stores from $1,250.",
+    "Freelance Shopify developer in Bangalore: 8+ years, 100+ e-commerce builds. Liquid themes, CRO, Figma-to-Shopify. Stores from $1,250.",
   path: "/shopify-developer-bangalore",
 });
 

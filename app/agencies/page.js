@@ -14,7 +14,7 @@ const CALENDLY_LINK = "https://calendly.com/saravan1996-krishna/15min";
 export const metadata = pageMeta({
   title: "White-Label Shopify Developer for Agencies",
   description:
-    "Outsource Shopify, WordPress and Next.js development to a white-label developer in India. NDA-friendly, Figma-to-Shopify builds, CRO and retainers from $1,200/month for 40 hours.",
+    "White-label Shopify, WordPress and Next.js developer in India for agencies. NDA-friendly, Figma-to-Shopify, CRO. Retainers from $1,200/month.",
   path: "/agencies",
 });
 
@@ -297,6 +297,31 @@ const page = () => {
               price: "1200",
               priceCurrency: "USD",
             },
+          }),
+        }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": "BreadcrumbList",
+                itemListElement: [
+                  { "@type": "ListItem", position: 1, name: "Home", item: "https://saravan.dev" },
+                  { "@type": "ListItem", position: 2, name: "For agencies", item: "https://saravan.dev/agencies" },
+                ],
+              },
+              {
+                "@type": "FAQPage",
+                mainEntity: agencyFaq.map((q) => ({
+                  "@type": "Question",
+                  name: q.title,
+                  acceptedAnswer: { "@type": "Answer", text: q.content },
+                })),
+              },
+            ],
           }),
         }}
       />
