@@ -34,6 +34,7 @@ freelance Shopify developer in India, Shopify freelancer India, hire a Shopify d
 - [Shopify Liquid development](https://saravan.dev/shopify-liquid-development): custom sections, metafields and theme fixes
 - [Shopify theme development](https://saravan.dev/shopify-theme-development): custom and ready-made theme builds
 - [Shopify app development](https://saravan.dev/shopify-app-development): a supplier-sync app case study
+- [AI-ready Shopify audit and setup](https://saravan.dev/shopify-ai-readiness-audit): product data, structured data and AI channel setup
 - [Services](https://saravan.dev/service): full list of services and FAQ
 - [White-label development for agencies](https://saravan.dev/agencies): retainers, NDA, process and FAQ
 - [White-label WordPress developer](https://saravan.dev/white-label-wordpress-developer): WordPress and WooCommerce development for agencies under NDA

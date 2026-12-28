@@ -5,7 +5,7 @@ import Link from "next/link";
 const rows = [
   { title: "For brands", desc: <>Store builds, redesigns and fixes. See the <Link href="/portfolio">portfolio</Link> and <Link href="/service">services</Link>.</>, href: "/portfolio", tag: "See work" },
   { title: "For agencies", desc: "Overflow theme and CRO work under your brand. 15+ projects delivered with a single agency partner.", href: "/agencies", tag: "Partner plans" },
-  { title: "Shopify services", desc: <><Link href="/shopify-theme-development">Theme development</Link> and <Link href="/shopify-liquid-development">Liquid work</Link>.</>, href: "/service", tag: "All services" },
+  { title: "Shopify services", desc: <><Link href="/shopify-theme-development">Theme development</Link> and <Link href="/shopify-liquid-development">Liquid work</Link>, plus an <Link href="/shopify-ai-readiness-audit">AI-ready store audit</Link>.</>, href: "/service", tag: "All services" },
   { title: "India", desc: <>Remote across India, based in <Link href="/shopify-developer-bangalore">Bangalore</Link>.</>, href: "/shopify-developer-india", tag: "All India" },
 ];
 
