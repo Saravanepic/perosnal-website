@@ -7,32 +7,20 @@ const Hero = () => {
         <div className="container">
           <div className="hero_text">
             <div className="left">
-              <h3 className="stroke_text hero-blur-in" style={{ "--d": "0s" }}>Hi there! 👋</h3>
-              <h1 className="hero-blur-in" style={{ "--d": "0.15s" }}>
-                Freelance Shopify Developer
-                <span className="stroke_text"> in Bangalore, India</span>
+              <p className="hero-name hero-blur-in" style={{ "--d": "0s" }}>
+                Hi, I&apos;m Saravan <span aria-hidden="true">👋</span>
+              </p>
+              <h1 className="hero-role hero-blur-in" style={{ "--d": "0.2s" }}>
+                Freelance Shopify Developer <span>in Bangalore, India</span>
               </h1>
-              <p className="hero-intro hero-blur-in" style={{ "--d": "0.3s" }}>
-                <span className="inline_text">
-                  I'm Saravan
-                  <span className="arrow">
-                    <div className="wings">
-                      <div className="wing">
-                        <span className="up" />
-                      </div>
-                      <div className="wing">
-                        <span className="down" />
-                      </div>
-                    </div>
-                  </span>
-                </span>
-              </p>
-              <p className="hero-proof hero-blur-in" style={{ "--d": "0.4s" }}>
-                Shopify Plus, CRO &amp; agency partner · 100+ builds · 8+ years
-              </p>
-              <p className="hero-book hero-blur-in" style={{ "--d": "0.45s" }}>
-                <a href="https://calendly.com/saravan1996-krishna/15min" target="_blank" rel="noopener noreferrer">Book a 15-minute call</a>
-              </p>
+              <div className="hero-side">
+                <p className="hero-proof hero-blur-in" style={{ "--d": "0.4s" }}>
+                  <span>Shopify Plus, CRO &amp; agency partner</span><span className="sep"> · </span><span>100+ builds · 8+ years</span>
+                </p>
+                <p className="hero-book hero-blur-in" style={{ "--d": "0.45s" }}>
+                  <a href="https://calendly.com/saravan1996-krishna/15min" target="_blank" rel="noopener noreferrer">Book a 15-minute call</a>
+                </p>
+              </div>
             </div>
           </div>
           <div className="hero_scroll_title">

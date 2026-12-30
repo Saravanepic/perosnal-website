@@ -361,6 +361,15 @@ html {
 .nicolas_sm_hero .hero-proof { margin-top: 14px; font-size: 15px; }
 .nicolas_sm_hero .hero-book { margin-top: 8px; position: relative; z-index: 5; }
 .nicolas_sm_hero .hero-book a { color: #fff; font-weight: 600; text-decoration: underline; text-decoration-color: #ffc04a; text-underline-offset: 4px; }
+/* desktop: experience and the call link sit on the right, level with the heading */
+@media (min-width: 1200px) {
+  .nicolas_sm_hero .hero_text .left { position: relative; }
+  .nicolas_sm_hero .hero-side { position: absolute; right: 0; top: 50%; translate: 0 -50%; width: 360px; padding-left: 22px; border-left: 2px solid #ffc04a; }
+  .nicolas_sm_hero .hero-side .hero-proof { margin: 0; font-size: 17px; line-height: 1.7; }
+  .nicolas_sm_hero .hero-side .hero-proof span { display: block; }
+  .nicolas_sm_hero .hero-side .hero-proof .sep { display: none; }
+  .nicolas_sm_hero .hero-side .hero-book { margin: 16px 0 0; font-size: 17px; }
+}
 
 /* inline links in landing and homepage rows were browser blue on the dark background */
 .nicolas_sm_experience .center p a { color: #ffc04a; text-decoration: underline; text-underline-offset: 3px; }
@@ -379,3 +388,12 @@ html {
   .nicolas_sm_interactive_list .list_inner .title { font-size: 30px; }
 }
 .nicolas_sm_interactive_list .title a::after { content: "\2197"; font-size: .45em; margin-left: .35em; vertical-align: super; color: #ffc04a; }
+
+/* home hero: the name is the big line, the job title (the h1) sits under it */
+.nicolas_sm_hero .hero_text .hero-name { margin: 0 0 14px; font-family: var(--font-bebas); font-size: 96px; line-height: 1; color: #fff; }
+.nicolas_sm_hero .hero_text .left h1.hero-role { margin: 0; font-size: 40px; line-height: 1.15; color: #ffc04a; }
+@media (max-width: 767px) {
+  .nicolas_sm_hero .hero_text .hero-name { font-size: 52px; }
+  .nicolas_sm_hero .hero_text .left h1.hero-role { font-size: 27px; }
+  .nicolas_sm_hero .hero-role span { display: block; }
+}

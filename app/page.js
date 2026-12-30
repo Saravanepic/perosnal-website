@@ -12,7 +12,7 @@ import NikolasLayout from "@/layouts/NikolasLayout";
 
 // Where the bubble sits as each section scrolls into view (see LiquidBubble for units)
 const BUBBLE_STOPS = [
-  { selector: "#home", x: -0.62, y: -0.2, scale: 0.6, alpha: 1, mobile: { x: -0.45, y: -0.63, scale: 0.7 } },
+  { selector: "#home", x: 0, y: -0.2, scale: 0.6, alpha: 1, mobile: { x: 0, y: -0.63, scale: 0.7 } },
   { selector: "#about", x: 0.62, y: 0, scale: 0.45, alpha: 0.9 },
   { selector: "#portfolio", x: 0.95, y: -0.35, scale: 0.18, alpha: 0 },
   { selector: ".nicolas_sm_testimonials", x: -0.7, y: 0.1, scale: 0.42, alpha: 0.85 },
