@@ -1,6 +1,6 @@
 ---
 title: "I almost quit freelancing in 2026"
-description: "Three months with no sales, a comeback in April, a week in Bali, and what I'm changing in 2027. A freelance developer's honest year, leaning towards Shopify."
+description: "Three months with no sales, a comeback in April, a week in Bali, and what I'm changing in 2027. My honest year as a freelance developer, mostly on Shopify."
 slug: "i-almost-quit-freelancing-in-2026"
 author: "Saravan"
 date: "2026-12-30"
@@ -45,9 +45,9 @@ By the second week of April I was working on two very different things. One was 
 
 Maanthan became the hardest thing I built this year. Shopify gives you checkout, accounts and admin from day one. In a custom portal you build all of it yourself: logins, roles, permissions, even what happens when one of ten resume uploads fails.
 
-If you want to know what actually works in a portal like this, [message me on LinkedIn](https://www.linkedin.com/in/saravana-krishna/) and I'll explain what I did.
+If you want to know what works in a portal like this, [message me on LinkedIn](https://www.linkedin.com/in/saravana-krishna/) and I'll explain what I did.
 
-Shopify is still my strongest skill. I worked on stores for an online shop in Australia, an Indian baby carrier brand with a Singapore store, Indian bathroom and diamond brands, a US cold plunge tub brand, and a brand whose bracelets remind people they're enough.
+Shopify is still my strongest skill. I worked on stores for an online shop in Australia and a US cold plunge tub brand. In India, there was a baby carrier brand with a Singapore store, plus bathroom and diamond brands. There was also a brand whose bracelets remind people they're enough.
 
 <details>
 <summary>The custom app I built</summary>
