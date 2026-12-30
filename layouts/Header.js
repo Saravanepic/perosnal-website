@@ -18,7 +18,6 @@ const Header = () => {
     { id: 3, title: "service", href: "/service" },
     { id: 4, title: "portfolio", href: "/portfolio" },
     { id: 6, title: "agencies", href: "/agencies" },
-    { id: 5, title: "my 2026", href: "/i-almost-quit-freelancing-in-2026" },
     // { id: 5, title: "contact", href: "contact" },
   ];
 

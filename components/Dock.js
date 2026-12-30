@@ -48,16 +48,6 @@ const items = [
     ),
   },
   {
-    title: "My 2026",
-    href: "/i-almost-quit-freelancing-in-2026",
-    icon: (
-      <>
-        <path d="M5 3h14a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1z" />
-        <path d="M8 8h8M8 12h8M8 16h5" />
-      </>
-    ),
-  },
-  {
     title: "Agencies",
     href: "/agencies",
     icon: (
