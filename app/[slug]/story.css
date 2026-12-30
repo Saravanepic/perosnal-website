@@ -228,3 +228,12 @@ html:has(.bl) body { overflow: visible !important; }
   .bl .bl-head .talk-link { padding: 6px 9px; }
 }
 @media (prefers-reduced-motion: reduce) { .bl * { transition: none !important; } .bl-hook { animation: none; } }
+
+/* the 2027 list fits on one screen: two columns on desktop, tight rows on a phone */
+.bl .ch-what-i-want-to-do-better-in-2027 ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.bl .ch-what-i-want-to-do-better-in-2027 li { margin: 0; padding: 11px 15px; font-size: 16px; line-height: 1.45; box-shadow: 4px 4px 0 var(--sun); }
+.bl .ch-what-i-want-to-do-better-in-2027 li:last-child:nth-child(odd) { grid-column: 1 / -1; }
+@media (max-width: 760px) {
+  .bl .ch-what-i-want-to-do-better-in-2027 ul { grid-template-columns: minmax(0, 1fr); gap: 7px; }
+  .bl .ch-what-i-want-to-do-better-in-2027 li { padding: 6px 11px; font-size: 14.5px; line-height: 1.35; border-width: 1.5px; border-radius: 10px; box-shadow: 3px 3px 0 var(--sun); }
+}
