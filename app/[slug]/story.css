@@ -74,8 +74,13 @@ html:has(.bl) body { overflow: visible !important; }
 /* the videos are upright, so each sits beside its own part of the story: right first, then left */
 .bl .scene { display: grid; grid-template-columns: minmax(0, 1fr) 300px; grid-template-areas: "text video"; align-items: center; gap: 56px; width: min(960px, 92vw); margin-left: 50%; translate: -50% 0; }
 .bl .scene.flip { grid-template-columns: 300px minmax(0, 1fr); grid-template-areas: "video text"; margin-top: 72px; }
-.bl .scene > video { grid-area: video; display: block; width: 100%; height: auto; aspect-ratio: 9 / 16; object-fit: cover; background: #0b2236; border-radius: 22px; border: 6px solid var(--paper); box-shadow: 0 24px 50px #0007; rotate: 2deg; cursor: pointer; -webkit-touch-callout: none; -webkit-user-select: none; user-select: none; }
-.bl .scene.flip > video { rotate: -2deg; }
+.bl .scene > .clip { grid-area: video; position: relative; rotate: 2deg; }
+.bl .clip video { display: block; width: 100%; height: auto; aspect-ratio: 9 / 16; object-fit: cover; background: #0b2236; border-radius: 22px; border: 6px solid var(--paper); box-shadow: 0 24px 50px #0007; cursor: pointer; -webkit-touch-callout: none; -webkit-user-select: none; user-select: none; }
+.bl .scene.flip > .clip { rotate: -2deg; }
+.bl .clip .play { display: none; position: absolute; top: 14px; right: 14px; width: 36px; height: 36px; padding: 0; border: 0; border-radius: 50%; background: #000a; cursor: pointer; }
+.bl .clip .play::before { content: ""; position: absolute; left: 14px; top: 11px; border-left: 11px solid #fff; border-block: 7px solid transparent; }
+.bl .clip.idle .play { display: block; animation: bl-show .2s .7s both; }
+@keyframes bl-show { from { opacity: 0; } }
 .bl .scene > div { grid-area: text; min-width: 0; }
 .bl .scene > div > p:last-child { margin-bottom: 0; }
 .bl .gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; margin-top: 2em; }
@@ -201,7 +206,8 @@ html:has(.bl) body { overflow: visible !important; }
   .bl .ch-bali-and-the-smaller-trips { padding-top: 40px; padding-bottom: 30px; margin: 20px 0; }
   .bl .scene, .bl .scene.flip { display: flex; flex-direction: column; gap: 22px; width: auto; margin-left: 0; translate: none; }
   .bl .scene.flip { margin-top: 36px; }
-  .bl .scene > video { width: 72%; margin: 0 auto; border-width: 4px; border-radius: 16px; }
+  .bl .scene > .clip { width: 72%; margin: 0 auto; }
+  .bl .clip video { border-width: 4px; border-radius: 16px; }
   .bl .gallery { gap: 10px; margin-top: 1.4em; }
   .bl .gallery img { border-width: 5px; border-bottom-width: 18px; }
   .bl a.btn { display: block; text-align: center; padding: 12px 18px; }

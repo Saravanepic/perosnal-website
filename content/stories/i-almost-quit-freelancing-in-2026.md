@@ -136,7 +136,10 @@ AI made me faster. Understanding what the client really needs is still my work.
 ## Bali, and the smaller trips
 
 <div class="scene">
+<div class="clip">
 <video src="/story/2026/quad-bike-waterfall-ride-bali.mp4" poster="/story/2026/quad-bike-waterfall-ride-bali-poster.jpg" aria-label="Riding a quad bike through the water below a waterfall" muted loop playsinline disablepictureinpicture disableremoteplayback preload="none"></video>
+<button type="button" class="play" aria-label="Play video"></button>
+</div>
 <div>
 
 In March I was thinking about finding a job. In September I was in Bali.
@@ -149,7 +152,10 @@ I took small trips within India too.
 </div>
 
 <div class="scene flip">
+<div class="clip">
 <video src="/story/2026/clear-water-rocky-beach-bali.mp4" poster="/story/2026/clear-water-rocky-beach-bali-poster.jpg" aria-label="Clear water and rocks on a beach in Bali" muted loop playsinline disablepictureinpicture disableremoteplayback preload="none"></video>
+<button type="button" class="play" aria-label="Play video"></button>
+</div>
 <div>
 
 Managing it is the hard part. Nobody pays you for those days and nobody does your work while you're away. So plan it early, tell your clients, and don't keep a launch in the same week.

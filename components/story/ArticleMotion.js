@@ -58,10 +58,21 @@ export default function ArticleMotion() {
     const tap = (e) => { const v = e.currentTarget; if (v.paused) v.play(); else v.pause(); };
     const noMenu = (e) => e.preventDefault();
     videos.forEach((v) => { v.tabIndex = 0; v.addEventListener("click", tap); v.addEventListener("contextmenu", noMenu); });
+    // A small play button shows whenever a video is not running (iPhone Low Power Mode blocks autoplay)
+    const unbind = videos.map((v) => {
+      const clip = v.closest(".clip"), button = clip.querySelector(".play");
+      const playing = () => clip.classList.remove("idle"), idle = () => clip.classList.add("idle"), start = () => v.play().catch(() => {});
+      v.muted = true;
+      if (v.paused) idle();
+      v.addEventListener("playing", playing);
+      v.addEventListener("pause", idle);
+      button.addEventListener("click", start);
+      return () => { v.removeEventListener("playing", playing); v.removeEventListener("pause", idle); button.removeEventListener("click", start); };
+    });
 
     // Reduced motion: no autoplay, a tap starts them
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-      return () => { bubble.disconnect(); stop(); };
+      return () => { unbind.forEach((f) => f()); bubble.disconnect(); stop(); };
     }
 
     // Videos play (always muted) while on screen. One the reader paused stays paused.
@@ -96,6 +107,7 @@ export default function ArticleMotion() {
     el.querySelectorAll("h2, .year, .sig, .wish").forEach((m) => pen.observe(m));
 
     return () => {
+      unbind.forEach((f) => f());
       stop();
       bubble.disconnect();
       player.disconnect();
