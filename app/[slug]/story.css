@@ -151,6 +151,22 @@ html:has(.bl) body { overflow: visible !important; }
 
 .bl-hook-title { display: block; margin: 0 36px 12px 0; padding: 0; border: 0; background: none; color: inherit; font: 900 22px/1.2 var(--bl-display), Georgia, serif; text-align: left; }
 
+/* New Year greeting at the very end; pops once when it comes into view */
+.bl .wish { display: inline-block; margin: 0 0 34px; padding: 16px 24px; background: var(--sun); color: var(--ink); border-radius: 16px; box-shadow: 6px 6px 0 var(--coral); rotate: -1deg; line-height: 1.45; }
+.bl .wish b { display: block; font: 900 28px/1.2 var(--bl-display), Georgia, serif; }
+.bl .wish span { display: block; font-size: 16px; }
+.bl .wish { transition: opacity .5s, translate .6s cubic-bezier(.2, 1.4, .4, 1); }
+.bl.anim .wish:not(.on) { opacity: 0; translate: 0 18px; }
+/* desktop: a wider column with tighter spacing, so more of the story fits on one screen */
+@media (min-width: 761px) {
+  .bl { font-size: 18px; line-height: 1.6; }
+  .bl .ch { padding: 22px max(24px, calc(50% - 350px)); }
+  .bl .ch p { margin-bottom: 1em; }
+  .bl h2 { font-size: clamp(32px, 3.2vw, 44px); margin: .4em 0 .55em; }
+  .bl .year { margin-top: 1.4em; }
+  .bl .year div { padding: 12px 14px; }
+  .bl .ch-bali-and-the-smaller-trips { padding-top: 48px; padding-bottom: 48px; margin: 20px 0; }
+}
 @media (max-width: 760px) {
   .bl { font-size: 17px; line-height: 1.65; }
   .bl-head { padding: 6px 14px 0; column-gap: 8px; font-size: 13px; flex-wrap: wrap; }

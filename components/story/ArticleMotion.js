@@ -87,9 +87,13 @@ export default function ArticleMotion() {
     el.classList.add("anim");
     const pen = new IntersectionObserver((entries) =>
       entries.forEach((e) => {
-        if (e.isIntersecting) { e.target.classList.add("on"); pen.unobserve(e.target); }
+        if (!e.isIntersecting) return;
+        e.target.classList.add("on");
+        pen.unobserve(e.target);
+        // at the very end the "Which one is you?" card would only be in the way
+        if (hook && e.target.matches(".wish")) close();
       }), { rootMargin: "0px 0px -20% 0px" });
-    el.querySelectorAll("h2, .year, .sig").forEach((m) => pen.observe(m));
+    el.querySelectorAll("h2, .year, .sig, .wish").forEach((m) => pen.observe(m));
 
     return () => {
       stop();

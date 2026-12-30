@@ -112,6 +112,11 @@ export default async function Page({ params }) {
       )}
 
       <footer className="bl-foot">
+        {/* a small greeting for whoever read to the end */}
+        <p className="wish">
+          <b>Happy New Year!</b>
+          <span>Thanks for reading till the end. I hope 2027 is kind to you and your work.</span>
+        </p>
         <div className="links">
           <a href="mailto:saravan1996.krishna@gmail.com">saravan1996.krishna@gmail.com</a>
           <a href="tel:+919494962048">+91 9494962048</a>
