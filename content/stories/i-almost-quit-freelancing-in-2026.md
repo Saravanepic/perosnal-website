@@ -4,7 +4,7 @@ description: "Three months with no sales, a comeback in April, a week in Bali, a
 slug: "i-almost-quit-freelancing-in-2026"
 author: "Saravan"
 date: "2026-12-31"
-image: "/story/2026/i-almost-quit-freelancing-2026-cover.png"
+image: "/story/2026/i-almost-quit-freelancing-2026-saravan.jpg"
 hero: "/story/2026/saravan-freelance-developer-bali-cliff.webp"
 heroSmall: "/story/2026/saravan-freelance-developer-bali-cliff-600.webp"
 heroAlt: "Saravan, freelance developer, smiling on a cliff above the blue sea in Bali"
