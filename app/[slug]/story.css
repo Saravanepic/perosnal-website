@@ -154,25 +154,27 @@ html:has(.bl) body { overflow: visible !important; }
 @media (max-width: 760px) {
   .bl { font-size: 17px; line-height: 1.65; }
   .bl-head { padding: 6px 14px 0; column-gap: 8px; font-size: 13px; flex-wrap: wrap; }
-  .bl-head .work-link { white-space: nowrap; }
+  .bl-head .work-link { white-space: nowrap; padding: 6px 0; }
   .bl-head .logo img { height: 30px; }
-  .bl .bl-head .talk-link { padding: 3px 11px; white-space: nowrap; }
+  .bl .bl-head .talk-link { padding: 6px 11px; white-space: nowrap; }
   .bl-year { margin-top: 5px; font-size: 10px; line-height: 16px; }
   .bl-hero { grid-template-columns: minmax(0, 1fr); min-height: 0; padding: 82px 20px 24px; gap: 22px; }
   .bl h1 { font-size: clamp(32px, 9.4vw, 40px); margin: 8px 0 12px; }
-  .bl .by { font-size: 13px; }
+  .bl .by { font-size: 14px; }
   .bl .lead { font-size: 17px; }
-  /* on phones the photo leads, then the title */
-  .bl-photo { order: -1; width: min(66vw, 280px); margin: 0 auto; justify-self: center; align-self: center; rotate: 1.5deg; }
-  .bl-photo::before { translate: -10px 10px; }
-  .bl-photo img { aspect-ratio: 4 / 5; max-height: none; border-radius: 160px 160px 12px 12px; }
-  .bl-photo::before { border-radius: 160px 160px 12px 12px; }
+  /* on phones the writing comes first: the photo sits small at the right edge, beside the title */
+  .bl-hero { position: relative; }
+  .bl-photo { position: absolute; top: 84px; right: 14px; width: min(100px, 26.5vw); margin: 0; rotate: 3deg; }
+  .bl-photo::before { translate: -6px 6px; border-radius: 60px 60px 8px 8px; }
+  .bl-photo img { aspect-ratio: 4 / 5; max-height: none; border-radius: 60px 60px 8px 8px; }
+  .bl .by { max-width: calc(100% - 27vw); }
+  .bl h1 { max-width: calc(100% - 27vw); font-size: min(34px, 9vw); margin: 10px 0 18px; }
   .bl .ch { padding: 18px 20px; }
   .bl h2 { font-size: 27px; margin: .4em 0 .6em; }
   .bl h2::after { width: 120px; height: 13px; margin-top: 4px; }
   .bl h2 { scroll-margin-top: 90px; }
   .bl figure { margin: 1.4em 0; }
-  .bl figcaption { font-size: 13px; margin-top: 14px; }
+  .bl figcaption { font-size: 14px; margin-top: 14px; }
   .bl blockquote { padding: 14px 16px; }
   .bl .year { grid-template-columns: minmax(0, 1fr); margin-top: 1.4em; gap: 5px; }
   .bl .year div { display: flex; justify-content: space-between; gap: 12px; padding: 8px 14px; }
@@ -207,6 +209,6 @@ html:has(.bl) body { overflow: visible !important; }
 @media (max-width: 359px) {
   .bl-head { padding-inline: 10px; column-gap: 6px; font-size: 12px; }
   .bl-head .logo img { height: 24px; }
-  .bl .bl-head .talk-link { padding: 3px 9px; }
+  .bl .bl-head .talk-link { padding: 6px 9px; }
 }
 @media (prefers-reduced-motion: reduce) { .bl * { transition: none !important; } .bl-hook { animation: none; } }

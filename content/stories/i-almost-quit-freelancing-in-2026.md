@@ -3,7 +3,7 @@ title: "I almost quit freelancing in 2026"
 description: "Three months with no sales, a comeback in April, a week in Bali, and what I'm changing in 2027. A freelance developer's honest year, leaning towards Shopify."
 slug: "i-almost-quit-freelancing-in-2026"
 author: "Saravan"
-date: "2026-12-31"
+date: "2026-12-30"
 image: "/story/2026/i-almost-quit-freelancing-2026-saravan.jpg"
 hero: "/story/2026/saravan-freelance-developer-bali-cliff.webp"
 heroSmall: "/story/2026/saravan-freelance-developer-bali-cliff-600.webp"
@@ -108,16 +108,7 @@ The baby carrier brand started with a homepage and later gave me their Black Fri
 
 So I don't treat launch day as the end. I fix small things, reply and stay in touch. <mark>One happy client can give you work for years.</mark>
 
-It's the same with agencies, and a lot of my work comes [through agencies](https://saravan.dev/agencies). I ask questions at the start, send updates before they ask, and flag problems early. <mark>If they don't have to chase you, they'll call you again.</mark>
-
-<details>
-<summary>How I work on agency projects</summary>
-
-When an agency gives me a project, I take full ownership of it. I read everything and ask my questions at the start. I send updates before they ask. If something is stuck, I tell them early and suggest what we can do. I test it, launch it, and stay for the fixes after that.
-
-I think many good developers lose clients here. The code is fine, but the agency has to keep calling to ask, "what's the status?"
-
-</details>
+It's the same with agencies, and a lot of my work comes [through agencies](https://saravan.dev/agencies). I ask questions at the start, send updates before they ask, and flag problems early. Many good developers lose clients here: the code is fine, but the agency has to keep asking for the status. <mark>If they don't have to chase you, they'll call you again.</mark>
 
 ## How I help
 
@@ -127,7 +118,7 @@ I don't just build what I'm asked to build. I say what works and what doesn't in
 
 You also need money that comes in every month.
 
-Offer a maintenance contract, or AMC (annual maintenance contract), after a project. Put a fixed scope on everything. With agencies, you can say, "Pay me $500 a month and keep me on hold for your work." That's how you scale.
+Offer a maintenance contract, or AMC (annual maintenance contract), after a project. Put a fixed scope on everything. With agencies, you can offer a monthly retainer, so they keep you on hold for their work. That's how you scale.
 
 ## How I use AI
 
@@ -200,6 +191,7 @@ But it worked. <mark>I started the year thinking about quitting, and I'm ending 
 Next year I want to work in a more planned way:
 
 - **Shopify first.** More product pages, more apps, going deeper.
+- **Build my own SaaS.** A portal of my own is something I've wanted for years.
 - **Old clients first,** and long-term work with a few good agencies.
 - **Budget before design.** No mockup until we've talked about money.
 - **Review before redesign.** Fix what matters first, then talk bigger work.
@@ -213,6 +205,8 @@ If you're a freelancer, or thinking of becoming one, I'd love to hear your story
 <div class="talk">
 <a class="btn" href="https://wa.me/919494962048?text=Hi%20Saravan%2C%20I%20read%20your%202026%20freelancing%20story%20and%20I%27d%20like%20to%20connect.%20Here%27s%20my%20story%3A%20">Share your story on WhatsApp</a>
 </div>
+
+A brand or an agency with a project? [Book a 15-minute call](https://calendly.com/saravan1996-krishna/15min).
 
 ## If this is your bad month
 

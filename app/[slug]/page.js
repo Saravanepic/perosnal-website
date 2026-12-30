@@ -70,7 +70,7 @@ export default async function Page({ params }) {
       <main>
         <div className="bl-hero">
           <div className="bl-intro">
-            <p className="by">{post.author}, {formatDate(post.date)}. {post.minutes} minute read.</p>
+            <p className="by">{post.author}, {formatDate(post.date)}. <span style={{ whiteSpace: "nowrap" }}>{post.minutes} minute read.</span></p>
             <h1>
               {post.title.split(" ").map((word, i) => (
                 <Fragment key={i}>
@@ -90,7 +90,7 @@ export default async function Page({ params }) {
           </div>
           {post.hero && (
             <figure className="bl-photo">
-              <img src={post.hero} srcSet={post.heroSmall && `${post.heroSmall} 560w, ${post.hero} 869w`} sizes="(max-width: 760px) 280px, 480px" alt={post.heroAlt || ""} width="869" height="1086" fetchPriority="high" />
+              <img src={post.hero} srcSet={post.heroSmall && `${post.heroSmall} 560w, ${post.hero} 869w`} sizes="(max-width: 760px) 100px, 480px" alt={post.heroAlt || ""} width="869" height="1086" fetchPriority="high" />
             </figure>
           )}
         </div>
