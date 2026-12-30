@@ -1,6 +1,5 @@
 "use client";
 import About from "@/components/About";
-import Blog from "@/components/Blog";
 import Hero from "@/components/Hero";
 import Partners from "@/components/Partners";
 import Portfolio from "@/components/Portfolio";
@@ -33,9 +32,6 @@ const page = () => {
       {/* Pricing */}
       <Pricing />
       {/* /Pricing */}
-      {/* Blog */}
-      <Blog />
-      {/* /Blog */}
     </NikolasLayout>
   );
 };

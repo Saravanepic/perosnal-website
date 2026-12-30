@@ -1,0 +1,212 @@
+/* Year journal: warm paper, deep ink, sunset coral, Bali sea. */
+body:has(.bl) { background: #f6eedf; }
+body:has(.bl) #preloader, body:has(.bl) .mouse-cursor, body:has(.bl) .dock, body:has(.bl) .dock_wrap, body:has(.bl) .btt-btn { display: none !important; }
+/* site CSS sets overflow-x:hidden on html and body, which stops position:sticky */
+html:has(.bl) { overflow-x: clip !important; }
+html:has(.bl) body { overflow: visible !important; }
+
+.bl {
+  --paper: #f6eedf; --ink: #1b1b1f; --soft: #5f5d63; --coral: #b53618; --sea: #11324d; --sun: #ffc54d;
+  --stroke: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 20' preserveAspectRatio='none'%3E%3Cpath d='M3 14C40 6 90 3 140 6c22 1 40 3 57 1M24 17c38-6 86-7 128-4' fill='none' stroke='black' stroke-width='3.5' stroke-linecap='round'/%3E%3C/svg%3E");
+  background: var(--paper); color: var(--ink);
+  font-family: var(--bl-text), system-ui, sans-serif; font-size: 20px; line-height: 1.7;
+}
+.bl *, .bl *::before, .bl *::after { box-sizing: border-box; min-width: 0; }
+.bl p, .bl li { font-family: inherit; font-size: inherit; line-height: inherit; color: inherit; margin: 0; }
+.bl h1, .bl h2 { font-family: var(--bl-display), Georgia, serif; font-weight: 900; color: inherit; letter-spacing: -.02em; text-wrap: balance; }
+.bl a { color: inherit; text-decoration: underline; text-decoration-color: var(--coral); text-decoration-thickness: 2px; text-underline-offset: 4px; }
+.bl a:hover { color: var(--coral); }
+.bl a:focus-visible, .bl video:focus-visible { outline: 3px solid var(--coral); outline-offset: 4px; }
+
+.bl-head { position: fixed; inset: 0 0 auto; z-index: 40; display: flex; align-items: center; flex-wrap: wrap; column-gap: 24px; padding: 10px 4vw 0; background: var(--ink); color: var(--paper); font-size: 16px; font-weight: 700; }
+.bl-head a { text-decoration: none; }
+.bl-head .logo { margin-right: auto; }
+.bl-head .logo img { display: block; height: 52px; width: auto; }
+.bl .bl-head .talk-link { background: var(--sun); color: var(--ink); padding: 6px 18px; border-radius: 40px; }
+.bl-year { position: relative; flex: 0 0 100%; display: grid; grid-template-columns: repeat(12, 1fr); margin-top: 6px; font-size: 11px; line-height: 20px; padding-bottom: 4px; text-align: center; color: #cfc8bd; }
+.bl-year i { position: absolute; left: 0; right: 0; bottom: 0; height: 4px; background: var(--sun); transform: scaleX(var(--read, 0)); transform-origin: left; }
+.bl-year span { position: relative; }
+
+/* hero */
+.bl-hero { max-width: 1180px; min-height: 100svh; margin: auto; padding: 130px 4vw 60px; display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: 5vw; align-items: center; }
+.bl h1 { font-size: clamp(44px, 6.2vw, 90px); line-height: 1; margin: 18px 0 28px; word-break: normal; overflow-wrap: normal; }
+.bl .by { font-size: 16px; font-weight: 700; color: var(--coral); }
+.bl .lead { font-size: 22px; max-width: 28em; }
+.bl-photo { position: relative; margin: 0; rotate: 2deg; }
+.bl-photo::before { content: ""; position: absolute; inset: 0; translate: -18px 18px; background: var(--coral); border-radius: 240px 240px 14px 14px; }
+.bl-photo img { position: relative; display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; max-height: 68svh; object-fit: cover; border-radius: 240px 240px 14px 14px; border: 2px solid var(--ink); }
+
+/* chapters */
+.bl .ch { padding: 40px max(24px, calc(50% - 340px)); }
+.bl .ch p { margin: 0 0 1.25em; }
+.bl h2 { font-size: clamp(34px, 4.6vw, 56px); line-height: 1.05; margin: .6em 0 .7em; }
+/* a hand-drawn pen stroke under each chapter title */
+.bl h2::after { content: ""; display: block; width: 170px; height: 18px; margin-top: 8px; background: var(--coral); -webkit-mask: var(--stroke) center / 100% 100% no-repeat; mask: var(--stroke) center / 100% 100% no-repeat; transition: clip-path .8s ease-out .25s; clip-path: inset(0 0 0 0); }
+.bl.anim h2:not(.on)::after { clip-path: inset(0 100% 0 0); }
+.bl .ch-bali-and-the-smaller-trips h2::after { background: var(--sun); }
+.bl strong { color: inherit; font-weight: 700; }
+.bl ul, .bl ol { padding-left: 1.3em; margin: 0 0 1.5em; }
+.bl ul { list-style: disc; }
+.bl li { margin-bottom: .6em; padding-left: .3em; }
+.bl li::marker { color: var(--coral); }
+/* highlighter pen: draws across when it comes into view */
+.bl mark { color: var(--ink); padding: .08em .2em; background: linear-gradient(var(--sun), var(--sun)) no-repeat 0 0 / 100% 100%; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+.bl blockquote { margin: 0 0 1.5em; padding: 22px 26px; background: #fffaf0; border: 2px solid var(--ink); border-radius: 18px 18px 18px 4px; box-shadow: 8px 8px 0 var(--ink); }
+.bl blockquote p:last-child { margin: 0; }
+.bl figure { margin: 2.2em 0; }
+.bl .ch figure img { width: 100%; height: auto; display: block; border: 2px solid var(--ink); border-radius: 14px; box-shadow: 10px 10px 0 var(--ink); }
+.bl figcaption { color: var(--soft); font-size: 16px; margin-top: 18px; line-height: 1.45; }
+
+.bl .year { display: grid; grid-template-columns: 3fr 5fr 1.7fr 3fr; gap: 6px; margin-top: 2.4em; line-height: 1.3; }
+.bl .year div { padding: 18px 14px; border-radius: 10px; border: 2px solid var(--ink); }
+.bl .year b, .bl .year span { display: block; font-size: 17px; color: inherit; }
+.bl .year .off { border-style: dashed; color: var(--soft); }
+.bl .year .on { background: var(--sun); }
+.bl .year .bali { background: var(--sea); color: var(--paper); }
+
+/* numbered client steps */
+.bl .ch-how-i-find-clients ol { list-style: none; padding: 0; counter-reset: step; }
+.bl .ch-how-i-find-clients ol li { counter-increment: step; position: relative; padding: 0 0 0 58px; margin-bottom: 1.2em; }
+.bl .ch-how-i-find-clients ol li::before { content: counter(step); position: absolute; left: 0; top: 0; width: 38px; height: 38px; display: grid; place-items: center; border-radius: 50%; background: var(--ink); color: var(--paper); font: 900 18px var(--bl-display), Georgia, serif; }
+
+/* Bali: the page turns into the sea */
+.bl .ch-bali-and-the-smaller-trips { background: var(--sea); color: var(--paper); padding-top: 90px; padding-bottom: 90px; margin: 40px 0; }
+/* the videos are upright, so each sits beside its own part of the story: right first, then left */
+.bl .scene { display: grid; grid-template-columns: minmax(0, 1fr) 300px; grid-template-areas: "text video"; align-items: center; gap: 56px; width: min(960px, 92vw); margin-left: 50%; translate: -50% 0; }
+.bl .scene.flip { grid-template-columns: 300px minmax(0, 1fr); grid-template-areas: "video text"; margin-top: 72px; }
+.bl .scene > video { grid-area: video; display: block; width: 100%; height: auto; aspect-ratio: 9 / 16; object-fit: cover; background: #0b2236; border-radius: 22px; border: 6px solid var(--paper); box-shadow: 0 24px 50px #0007; rotate: 2deg; cursor: pointer; -webkit-touch-callout: none; -webkit-user-select: none; user-select: none; }
+.bl .scene.flip > video { rotate: -2deg; }
+.bl .scene > div { grid-area: text; min-width: 0; }
+.bl .scene > div > p:last-child { margin-bottom: 0; }
+.bl .gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; margin-top: 2em; }
+.bl .gallery img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 4; object-fit: cover; background: #0b2236; border: 8px solid var(--paper); border-bottom-width: 28px; border-radius: 4px; box-shadow: 0 16px 34px #0006; }
+.bl .gallery > :first-child { rotate: -3deg; }
+.bl .gallery > :last-child { rotate: 3deg; }
+
+/* the swim photo: a small bubble that floats in only while the Bali chapter is on screen.
+   Without the page script it stays in the text as a small circle. */
+.bl .ch figure.snap { width: 190px; margin: 2em auto; text-align: center; }
+.bl .ch figure.snap img { aspect-ratio: 1; object-fit: cover; object-position: 50% 50%; border-radius: 50%; border: 4px solid var(--paper); box-shadow: 0 10px 24px #0006; }
+.bl .ch figure.snap figcaption { color: var(--paper); }
+.bl.anim .ch figure.snap { position: fixed; z-index: 45; right: 24px; bottom: 26px; width: auto; max-width: 290px; margin: 0; display: flex; align-items: flex-end; gap: 10px; text-align: left; pointer-events: none; opacity: 0; visibility: hidden; transition: opacity .4s, visibility .4s; }
+.bl.anim .ch figure.snap.show { opacity: 1; visibility: visible; }
+/* the caption says its line, then gets out of the way of the text; the small photo stays */
+.bl.anim .ch figure.snap.show figcaption { animation: bl-hush .5s 4s forwards; }
+@keyframes bl-hush { to { opacity: 0; visibility: hidden; } }
+.bl.anim .ch figure.snap img { flex: 0 0 76px; width: 76px; height: 76px; border-width: 3px; order: 2; }
+.bl.anim .ch figure.snap figcaption { margin: 0 0 30px; padding: 9px 13px; background: var(--paper); color: var(--ink); border-radius: 16px 16px 4px 16px; font-size: 14px; line-height: 1.35; box-shadow: 0 10px 24px #0005; }
+@media (max-width: 760px) {
+  .bl.anim .ch figure.snap { right: 10px; bottom: 62px; max-width: 230px; gap: 7px; }
+  .bl.anim .ch figure.snap img { flex-basis: 54px; width: 54px; height: 54px; }
+  .bl.anim .ch figure.snap figcaption { font-size: 12px; padding: 7px 10px; margin-bottom: 20px; }
+}
+
+/* optional detail: closed by default */
+.bl details { margin: 0 0 1.5em; border-top: 2px solid #1b1b1f26; border-bottom: 2px solid #1b1b1f26; }
+.bl summary { cursor: pointer; list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 12px 0; font-weight: 700; }
+.bl summary::-webkit-details-marker { display: none; }
+.bl summary::after { content: "+"; flex: 0 0 auto; width: 30px; height: 30px; border-radius: 50%; background: var(--sun); color: var(--ink); display: grid; place-items: center; font-size: 20px; line-height: 1; transition: rotate .25s; }
+.bl details[open] summary::after { rotate: 45deg; }
+.bl summary:focus-visible { outline: 3px solid var(--coral); outline-offset: 3px; }
+.bl details > :not(summary):last-child { margin-bottom: 1em; }
+.bl details blockquote { box-shadow: 4px 4px 0 var(--ink); margin-right: 6px; }
+
+/* 2027 list as cards */
+.bl .ch-what-i-want-to-do-better-in-2027 ul { list-style: none; padding: 0; }
+.bl .ch-what-i-want-to-do-better-in-2027 li { border: 2px solid var(--ink); border-radius: 12px; padding: 14px 20px; margin-bottom: 14px; background: #fffaf0; box-shadow: 6px 6px 0 var(--sun); }
+
+.bl .talk { margin: 1.8em 0 0; }
+.bl a.btn { display: inline-block; background: var(--coral); color: #fff; font-weight: 700; padding: 14px 28px; border-radius: 40px; text-decoration: none; box-shadow: 5px 5px 0 var(--ink); }
+.bl a.btn:hover { color: #fff; transform: translate(-1px, -2px); box-shadow: 7px 8px 0 var(--ink); }
+.bl .ch.last { padding-bottom: 100px; }
+/* the signature from the logo, written out left to right */
+.bl .sig { width: 300px; max-width: 80%; margin: 8px 0 0; }
+.bl .sig i { display: block; aspect-ratio: 475 / 112; background: var(--ink); -webkit-mask: url(/story/2026/saravan-krishna-signature.png) left / contain no-repeat; mask: url(/story/2026/saravan-krishna-signature.png) left / contain no-repeat; clip-path: inset(0 0 0 0); transition: clip-path 2.2s cubic-bezier(.45, .05, .55, .95); }
+.bl.anim .sig:not(.on) i { clip-path: inset(0 100% 0 0); }
+
+/* title: the pen circles the year once */
+.bl h1 .w { display: inline-block; position: relative; }
+.bl .scribble { position: absolute; left: -8%; top: -4%; width: 116%; height: 112%; overflow: visible; pointer-events: none; fill: none; stroke: var(--coral); stroke-width: 4; stroke-linecap: round; }
+@media (prefers-reduced-motion: no-preference) {
+  .bl .scribble path { stroke-dasharray: 1 1; animation: bl-draw 1s ease-in-out .4s both; }
+}
+@keyframes bl-draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+
+/* opening card: small, in the corner, easy to close */
+.bl h2 { scroll-margin-top: 130px; }
+.bl-hook { position: fixed; right: 20px; bottom: 20px; z-index: 10000; width: 320px; padding: 20px; background: var(--ink); color: var(--paper); border-radius: 18px; box-shadow: 8px 8px 0 var(--coral); animation: bl-pop .5s cubic-bezier(.33, 1, .68, 1) both; }
+.bl-hook[hidden] { display: none !important; }
+.bl .bl-hook a { display: block; margin-top: 8px; padding: 10px 14px; border: 1px solid #f6eedf55; border-radius: 40px; font-size: 16px; line-height: 1.3; text-decoration: none; }
+.bl .bl-hook a:hover { background: var(--sun); border-color: var(--sun); color: var(--ink); }
+.bl-hook button[aria-label] { position: absolute; top: 10px; right: 10px; width: 36px; height: 36px; padding: 0; border: 0; border-radius: 50%; background: #ffffff1f; color: inherit; font-size: 22px; line-height: 1; cursor: pointer; }
+.bl-hook button:focus-visible { outline: 3px solid var(--sun); }
+@keyframes bl-pop { from { transform: translateY(8px); } }
+/* the year strip arrives once, all together */
+.bl .year { transition: opacity .8s ease; }
+.bl.anim .year:not(.on) { opacity: 0; }
+
+.bl-foot { background: var(--ink); color: var(--paper); padding: 56px 4vw 100px; font-size: 16px; }
+.bl-foot .links { display: flex; flex-wrap: wrap; gap: 12px 30px; }
+.bl-foot small { display: block; margin-top: 32px; opacity: .7; }
+
+.bl-hook-title { display: block; margin: 0 36px 12px 0; padding: 0; border: 0; background: none; color: inherit; font: 900 22px/1.2 var(--bl-display), Georgia, serif; text-align: left; }
+
+@media (max-width: 760px) {
+  .bl { font-size: 17px; line-height: 1.65; }
+  .bl-head { padding: 6px 14px 0; column-gap: 8px; font-size: 13px; flex-wrap: wrap; }
+  .bl-head .work-link { white-space: nowrap; }
+  .bl-head .logo img { height: 30px; }
+  .bl .bl-head .talk-link { padding: 3px 11px; white-space: nowrap; }
+  .bl-year { margin-top: 5px; font-size: 10px; line-height: 16px; }
+  .bl-hero { grid-template-columns: minmax(0, 1fr); min-height: 0; padding: 82px 20px 24px; gap: 22px; }
+  .bl h1 { font-size: clamp(32px, 9.4vw, 40px); margin: 8px 0 12px; }
+  .bl .by { font-size: 13px; }
+  .bl .lead { font-size: 17px; }
+  /* on phones the photo leads, then the title */
+  .bl-photo { order: -1; width: min(66vw, 280px); margin: 0 auto; justify-self: center; align-self: center; rotate: 1.5deg; }
+  .bl-photo::before { translate: -10px 10px; }
+  .bl-photo img { aspect-ratio: 4 / 5; max-height: none; border-radius: 160px 160px 12px 12px; }
+  .bl-photo::before { border-radius: 160px 160px 12px 12px; }
+  .bl .ch { padding: 18px 20px; }
+  .bl h2 { font-size: 27px; margin: .4em 0 .6em; }
+  .bl h2::after { width: 120px; height: 13px; margin-top: 4px; }
+  .bl h2 { scroll-margin-top: 90px; }
+  .bl figure { margin: 1.4em 0; }
+  .bl figcaption { font-size: 13px; margin-top: 14px; }
+  .bl blockquote { padding: 14px 16px; }
+  .bl .year { grid-template-columns: minmax(0, 1fr); margin-top: 1.4em; gap: 5px; }
+  .bl .year div { display: flex; justify-content: space-between; gap: 12px; padding: 8px 14px; }
+  .bl .year b, .bl .year span { font-size: 15px; }
+  .bl .ch-how-i-find-clients ol li { padding-left: 44px; }
+  .bl .ch-how-i-find-clients ol li::before { width: 30px; height: 30px; font-size: 15px; }
+  .bl .ch-what-i-want-to-do-better-in-2027 li { padding: 10px 14px; margin-bottom: 10px; }
+  .bl .ch-bali-and-the-smaller-trips { padding-top: 40px; padding-bottom: 30px; margin: 20px 0; }
+  .bl .scene, .bl .scene.flip { display: flex; flex-direction: column; gap: 22px; width: auto; margin-left: 0; translate: none; }
+  .bl .scene.flip { margin-top: 36px; }
+  .bl .scene > video { width: 72%; margin: 0 auto; border-width: 4px; border-radius: 16px; }
+  .bl .gallery { gap: 10px; margin-top: 1.4em; }
+  .bl .gallery img { border-width: 5px; border-bottom-width: 18px; }
+  .bl a.btn { display: block; text-align: center; padding: 12px 18px; }
+  .bl .ch.last { padding-bottom: 50px; }
+  .bl .sig { width: 220px; }
+  .bl-foot { padding: 34px 20px 40px; font-size: 14px; }
+  /* the floating button would sit on top of the text on a narrow screen */
+  body:has(.bl) .cw-btn { display: none !important; }
+
+  /* opening card: only a small pill until tapped */
+  .bl-hook { right: 12px; bottom: 14px; left: auto; width: auto; padding: 6px 6px 6px 16px; display: flex; align-items: center; gap: 8px; border-radius: 40px; box-shadow: 4px 4px 0 var(--coral); }
+  .bl-hook button[aria-label] { position: static; order: 2; width: 32px; height: 32px; }
+  .bl .bl-hook a { display: none; }
+  .bl-hook-title { margin: 0; font-size: 16px; min-height: 32px; cursor: pointer; }
+  .bl-hook.open { display: block; left: 12px; padding: 14px; border-radius: 16px; }
+  .bl-hook.open[hidden] { display: none; }
+  .bl-hook.open button[aria-label] { position: absolute; top: 8px; right: 8px; }
+  .bl-hook.open .bl-hook-title { margin: 0 36px 8px 0; }
+  .bl .bl-hook.open a { display: block; margin-top: 6px; padding: 7px 14px; font-size: 15px; }
+}
+@media (max-width: 359px) {
+  .bl-head { padding-inline: 10px; column-gap: 6px; font-size: 12px; }
+  .bl-head .logo img { height: 24px; }
+  .bl .bl-head .talk-link { padding: 3px 9px; }
+}
+@media (prefers-reduced-motion: reduce) { .bl * { transition: none !important; } .bl-hook { animation: none; } }

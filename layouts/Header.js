@@ -18,7 +18,7 @@ const Header = () => {
     { id: 3, title: "service", href: "/service" },
     { id: 4, title: "portfolio", href: "/portfolio" },
     { id: 6, title: "agencies", href: "/agencies" },
-    // { id: 5, title: "blog", href: "blog" },
+    { id: 5, title: "my 2026", href: "/i-almost-quit-freelancing-in-2026" },
     // { id: 5, title: "contact", href: "contact" },
   ];
 
@@ -30,7 +30,7 @@ const Header = () => {
           <div className="mobile_in">
             <div className="logo">
               <Link href="/">
-                <img src="img/logo/MobileLogo.png" alt="Saravan logo" />
+                <img src="/img/logo/MobileLogo.png" alt="Saravan logo" />
               </Link>
             </div>
             <div className="trigger" onClick={() => setToggle(!toggle)}>
@@ -66,7 +66,7 @@ const Header = () => {
             <HeaderLights />
             <div className="logo">
               <Link href="/">
-                <img src="img/logo/saravan_logo.png" alt="Saravan logo" />
+                <img src="/img/logo/saravan_logo.png" alt="Saravan logo" />
               </Link>
             </div>
             <div className="menu">
@@ -91,7 +91,7 @@ const Header = () => {
             </div>
             <div className="button">
               <Link href="https://wa.me/919494962048?text=Hello, I am reaching out for some work to be done">
-                Let's talk <img src="img/header/arrow.png" alt="arrow" />
+                Let's talk <img src="/img/header/arrow.png" alt="arrow" />
               </Link>
             </div>
           </div>
@@ -117,7 +117,6 @@ export const OnePageHeader = () => {
     { id: 2, title: "about", href: "#about" },
     { id: 3, title: "service", href: "#service" },
     { id: 4, title: "portfolio", href: "#portfolio" },
-    { id: 4, title: "Blog", href: "#blog" },
     { id: 5, title: "contact", href: "#contact" },
   ];
 
@@ -129,7 +128,7 @@ export const OnePageHeader = () => {
           <div className="mobile_in">
             <div className="logo">
               <Link href="/">
-                <img src="img/logo/saravan_logo.png" alt="Saravan logo" />
+                <img src="/img/logo/saravan_logo.png" alt="Saravan logo" />
               </Link>
             </div>
             <div className="trigger" onClick={() => setToggle(!toggle)}>
@@ -164,7 +163,7 @@ export const OnePageHeader = () => {
           <div className="overlay_content">
             <div className="logo">
               <Link href="/">
-                <img src="img/logo/saravan_logo.png" alt="Saravan logo" />
+                <img src="/img/logo/saravan_logo.png" alt="Saravan logo" />
               </Link>
             </div>
             <div className="menu">
@@ -178,7 +177,7 @@ export const OnePageHeader = () => {
             </div>
             <div className="button">
               <Link href="contact">
-                Let's talk <img src="img/header/arrow.png" alt="arrow" />
+                Let's talk <img src="/img/header/arrow.png" alt="arrow" />
               </Link>
             </div>
           </div>

@@ -3,7 +3,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 
-// Same five links as the header menu
+// Same links as the header menu
 const items = [
   {
     title: "Home",
@@ -44,6 +44,16 @@ const items = [
         <rect x="3" y="7" width="18" height="13" rx="2" />
         <path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2" />
         <line x1="3" y1="13" x2="21" y2="13" />
+      </>
+    ),
+  },
+  {
+    title: "My 2026",
+    href: "/i-almost-quit-freelancing-in-2026",
+    icon: (
+      <>
+        <path d="M5 3h14a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1z" />
+        <path d="M8 8h8M8 12h8M8 16h5" />
       </>
     ),
   },

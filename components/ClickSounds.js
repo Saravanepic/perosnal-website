@@ -10,6 +10,8 @@ const TARGETS =
 export default function ClickSounds() {
   useEffect(() => {
     const onPointerDown = (e) => {
+      // no sound while someone is reading the article
+      if (window.location.pathname === "/i-almost-quit-freelancing-in-2026") return;
       if (!e.target.closest?.(TARGETS)) return;
       let on = false;
       try {

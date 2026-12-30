@@ -1,6 +1,5 @@
 "use client";
 import About from "@/components/About";
-import Blog from "@/components/Blog";
 import Hero from "@/components/Hero";
 import HomePaths from "@/components/HomePaths";
 import LiquidBubble from "@/components/LiquidBubble";
@@ -46,9 +45,6 @@ const page = () => {
       <Pricing />
       <HomePaths />
       {/* /Pricing */}
-      {/* Blog */}
-      {/* <Blog /> */}
-      {/* /Blog */}
     </NikolasLayout>
   );
 };

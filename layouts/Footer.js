@@ -41,17 +41,27 @@ const Footer = () => {
                         <span>Facebook</span>
                         <img
                           className="sm_svg"
-                          src="img/svg/down_arrow.svg"
+                          src="/img/svg/down_arrow.svg"
                           alt=""
                         />
                       </a>
                     </li> */}
                     <li>
+                      <a href="/i-almost-quit-freelancing-in-2026">
+                        <span>My 2026</span>
+                        <img
+                          className="sm_svg"
+                          src="/img/svg/down_arrow.svg"
+                          alt=""
+                        />
+                      </a>
+                    </li>
+                    <li>
                       <a href="https://www.linkedin.com/in/saravana-krishna/" target="_blank">
                         <span>Linkedin</span>
                         <img
                           className="sm_svg"
-                          src="img/svg/down_arrow.svg"
+                          src="/img/svg/down_arrow.svg"
                           alt=""
                         />
                       </a>
@@ -61,7 +71,7 @@ const Footer = () => {
                         <span>Book a Slot</span>
                         <img
                           className="sm_svg"
-                          src="img/svg/down_arrow.svg"
+                          src="/img/svg/down_arrow.svg"
                           alt=""
                         />
                       </a>
@@ -72,7 +82,7 @@ const Footer = () => {
                         <span>Hire Me on Upwork</span>
                         <img
                           className="sm_svg"
-                          src="img/svg/down_arrow.svg"
+                          src="/img/svg/down_arrow.svg"
                           alt=""
                         />
                       </a>
@@ -84,7 +94,7 @@ const Footer = () => {
                         <span>Behance</span>
                         <img
                           className="sm_svg"
-                          src="img/svg/down_arrow.svg"
+                          src="/img/svg/down_arrow.svg"
                           alt=""
                         />
                       </a>
@@ -94,7 +104,7 @@ const Footer = () => {
                         <span>Dribbble</span>
                         <img
                           className="sm_svg"
-                          src="img/svg/down_arrow.svg"
+                          src="/img/svg/down_arrow.svg"
                           alt=""
                         />
                       </a>

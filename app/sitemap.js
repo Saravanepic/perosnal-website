@@ -1,7 +1,9 @@
+import { getPosts, postMedia } from "@/utility/story";
+
 const BASE_URL = "https://saravan.dev";
 const LAST_MODIFIED = new Date("2026-12-28");
 
-// Only real pages; template demo routes (blog, intro, *_single, ...) are noindexed and left out
+// Only real pages; template demo routes (intro, *_single, ...) are noindexed and left out
 const routes = [
   { path: "", priority: 1 },
   { path: "/shopify-developer-india", priority: 0.9 },
@@ -36,10 +38,21 @@ const routes = [
 ];
 
 export default function sitemap() {
+  const posts = getPosts().map((post) => {
+    const { images, videos } = postMedia(post);
+    return {
+      url: `${BASE_URL}/${post.slug}`,
+      lastModified: new Date(post.date),
+      changeFrequency: "yearly",
+      priority: 0.6,
+      images: images.map((src) => BASE_URL + src),
+      videos: videos.map((v) => ({ title: v.title, description: v.title, thumbnail_loc: BASE_URL + v.poster, content_loc: BASE_URL + v.src })),
+    };
+  });
   return routes.map(({ path, priority }) => ({
     url: `${BASE_URL}${path}`,
     lastModified: LAST_MODIFIED, // bump when page content really changes; new Date() tells crawlers everything changes every build
     changeFrequency: "monthly",
     priority,
-  }));
+  })).concat(posts);
 }
